@@ -14,7 +14,8 @@
     vg: "VG", ws: "WS", wsr: "WSR", sve: "SVE", ll: "LL", pw: "PW", holo: "Holo", god: "ゴジラ",
     dm: "DM", wixoss: "WX", horobeat: "HB", nijisanji: "にじなな", conan: "コナン", haikyu: "ハイキュー",
     fftcg: "FFTCG", onepiece: "OPCG", unionarena: "UA", battlespirits: "BS", digimon: "DCG",
-    dbsfw: "DBFW", gundam: "GCG", naruto: "ナルト"
+    dbsfw: "DBFW", gundam: "GCG", naruto: "ナルト",
+    xrossstars: "XS", grandarchive: "GA"
   };
   var WEEKDAYS = ["日", "一", "二", "三", "四", "五", "六"];
   var RANGE_START = "2026-12";

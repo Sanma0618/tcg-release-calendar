@@ -58,6 +58,8 @@ LISTING_URLS = {
     "dbsfw": "https://www.dbs-cardgame.com/fw/jp/products/",
     "gundam": "https://www.gundam-gcg.com/jp/products/list.php",
     "naruto": "https://www.naruto-cardgame.com/jp/products/",
+    "xrossstars": "https://xross-stars.com/product",
+    "grandarchive": "https://www.gatcg.com/article/products",
 }
 
 # ---------------------------------------------------------------- HTML tree
@@ -560,6 +562,47 @@ def make_fetcher(timeout=30):
     return fetch
 
 
+EN_MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july",
+                                        "august", "september", "october", "november", "december"], 1)}
+
+
+def ga_extract(fetch, window_from):
+    """Grand Archive：商品列表頁的橫幅標題格式為「商品名 (Set 類型 - December 11th, 2026)」。"""
+    base = LISTING_URLS["grandarchive"]
+    root = parse_html(fetch(base))
+    items = []
+    rx = re.compile(r"\(([^()]*?)\s+-\s+([A-Za-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d\d)\s*\)")
+    for a in iter_nodes(root):
+        if a.tag != "a" or "banner" not in a.cls.split():
+            continue
+        title_node = None
+        for c in iter_nodes(a):
+            if "banner__title" in c.cls.split():
+                title_node = c
+                break
+        text = text_of(title_node if title_node is not None else a)
+        m = rx.search(text)
+        if not m:
+            continue  # 只有月份或未定日期的商品不列入
+        mon = EN_MONTHS.get(m.group(2).lower())
+        if not mon:
+            continue
+        try:
+            date = dt.date(int(m.group(4)), mon, int(m.group(3))).isoformat()
+        except ValueError:
+            continue
+        name = text[:m.start()].strip()
+        kind = m.group(1).strip()
+        href = (a.attrs.get("href") or "").strip()
+        items.append({
+            "date": date,
+            "title": f"{name} ({kind})" if kind else name,
+            "category": kind,
+            "url": urljoin(base, href) if href else base,
+        })
+    return items
+
+
 # ---------------------------------------------------------------- main logic
 def taipei_today():
     return dt.datetime.now(TAIPEI).date()
@@ -661,6 +704,8 @@ def main():
                     found = ll_extract(fetch, window_from)
                 elif gid == "fftcg":
                     found = fftcg_extract(fetch, window_from)
+                elif gid == "grandarchive":
+                    found = ga_extract(fetch, window_from)
                 else:
                     found = generic_extract(fetch(url), url, window_from)
             except Exception as e:  # noqa: BLE001
@@ -710,7 +755,7 @@ def main():
                     "game": gid,
                     "gameName": game_names.get(gid, g.get("name", gid)),
                     "product": title,
-                    "note": "日本語版",
+                    "note": "英語版" if gid == "grandarchive" else "日本語版",
                     "source": it.get("url") or url,
                 }
                 added_here.append(entry)

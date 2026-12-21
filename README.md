@@ -1,6 +1,6 @@
 # TCG 發售月曆
 
-整理武士道（Bushiroad）、タカラトミー（Takara Tomy）、スクウェア・エニックス（Square Enix）、バンダイ（BANDAI）旗下 TCG 的**日文版**卡牌商品發售日。
+整理武士道（Bushiroad）、タカラトミー（Takara Tomy）、スクウェア・エニックス（Square Enix）、バンダイ（BANDAI）、Game & Co.（Xross Stars）旗下 TCG 的**日文版**卡牌商品發售日，以及 Grand Archive（Weebs of the Shore，目前僅有英語版）的官方發售日。
 純靜態網頁（HTML / CSS / JavaScript，不需建置）。
 
 **網址：https://sanma0618.github.io/tcg-release-calendar/**

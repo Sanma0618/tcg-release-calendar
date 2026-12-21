@@ -211,6 +211,27 @@
       "releasePageHint": "https://www.naruto-cardgame.com/jp/products/",
       "color": "#fcd34d",
       "cellTag": "ナルト"
+    },
+    {
+      "id": "xrossstars",
+      "name": "Xross Stars",
+      "shortName": "Xross Stars",
+      "publisher": "Game & Co.",
+      "source": "https://xross-stars.com/product",
+      "releasePageHint": "https://xross-stars.com/product（第2頁 /product?page=2）",
+      "color": "#6d28d9",
+      "cellTag": "XS"
+    },
+    {
+      "id": "grandarchive",
+      "name": "Grand Archive",
+      "shortName": "Grand Archive TCG",
+      "publisher": "Weebs of the Shore",
+      "source": "https://www.gatcg.com/article/products",
+      "releasePageHint": "https://www.gatcg.com/article/products",
+      "color": "#65a30d",
+      "cellTag": "GA",
+      "note": "目前僅有英語版，以英語版官方發售日收錄"
     }
   ]
 }

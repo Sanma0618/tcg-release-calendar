@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 14:36 (UTC+8)",
+  "updatedAt": "2026-12-22 01:21 (UTC+8)",
   "games": [
     {
       "id": "vg",
@@ -154,6 +154,20 @@
       "shortName": "NARUTO Card Game",
       "publisher": "BANDAI",
       "source": "https://www.naruto-cardgame.com/jp/products/"
+    },
+    {
+      "id": "xrossstars",
+      "name": "Xross Stars",
+      "shortName": "Xross Stars",
+      "publisher": "Game & Co.",
+      "source": "https://xross-stars.com/product"
+    },
+    {
+      "id": "grandarchive",
+      "name": "Grand Archive",
+      "shortName": "Grand Archive TCG",
+      "publisher": "Weebs of the Shore",
+      "source": "https://www.gatcg.com/article/products"
     }
   ],
   "releases": [
@@ -220,6 +234,14 @@
       "product": "NEW CARD SELECTION 僕のヒーローアカデミア",
       "note": "日本語版",
       "source": "https://www.unionarena-tcg.com/jp/products/other/new_card_selection/mha.php"
+    },
+    {
+      "date": "2026-12-11",
+      "game": "grandarchive",
+      "gameName": "Grand Archive",
+      "product": ".asphodel/cantabile (Expansion Set)",
+      "note": "英語版",
+      "source": "https://www.gatcg.com/article/asphodel-cantabile-product-information"
     },
     {
       "date": "2026-12-12",
@@ -580,6 +602,14 @@
       "product": "【公認店限定】正しい心を持ったサイヤ人セット",
       "note": "日本語版",
       "source": "https://www.dbs-cardgame.com/fw/jp/products/01_568.html"
+    },
+    {
+      "date": "2027-02-19",
+      "game": "xrossstars",
+      "gameName": "Xross Stars",
+      "product": "デッキカスタムボックスvol.1",
+      "note": "日本語版",
+      "source": "https://xross-stars.com/product/DCB01"
     },
     {
       "date": "2027-02-26",
