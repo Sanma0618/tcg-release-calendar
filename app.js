@@ -12,9 +12,9 @@
   var FALLBACK_COLORS = ["#78716c", "#a3a3a3", "#65a30d", "#92400e", "#be185d", "#475569"];
   var CELL_TAG = {
     vg: "VG", ws: "WS", wsr: "WSR", sve: "SVE", ll: "LL", pw: "PW", holo: "Holo", god: "ゴジラ",
-    dm: "DM", wixoss: "WIX", horobeat: "HB", nijisanji: "にじなな", conan: "コナン", haikyu: "ハイキュー",
-    fftcg: "FFTCG", onepiece: "ワンピ", unionarena: "ユニアリ", battlespirits: "バトスピ", digimon: "デジカ",
-    dbsfw: "DBFW", gundam: "ガンダム", naruto: "ナルト"
+    dm: "DM", wixoss: "WX", horobeat: "HB", nijisanji: "にじなな", conan: "コナン", haikyu: "ハイキュー",
+    fftcg: "FFTCG", onepiece: "OPCG", unionarena: "UA", battlespirits: "BS", digimon: "DCG",
+    dbsfw: "DBFW", gundam: "GCG", naruto: "ナルト"
   };
   var WEEKDAYS = ["日", "一", "二", "三", "四", "五", "六"];
   var RANGE_START = "2026-12";
@@ -82,6 +82,39 @@
     if (cls) e.className = cls;
     if (text != null) e.textContent = text;
     return e;
+  }
+
+  // ---------- filter cookie ----------
+  var FILTER_COOKIE = "tcg_calendar_filters";
+  function saveFilters() {
+    try {
+      var payload = { p: state.selectedPublishers, i: state.selectedGames, e: state.hiddenGames };
+      document.cookie = FILTER_COOKIE + "=" + encodeURIComponent(JSON.stringify(payload)) + "; max-age=31536000; path=/; SameSite=Lax";
+    } catch (e) {}
+  }
+  function readCookie(name) {
+    var parts = (document.cookie || "").split(";");
+    for (var i = 0; i < parts.length; i++) {
+      var kv = parts[i].trim();
+      if (kv.indexOf(name + "=") === 0) return kv.slice(name.length + 1);
+    }
+    return null;
+  }
+  function restoreFilters() {
+    try {
+      var raw = readCookie(FILTER_COOKIE);
+      if (!raw) return;
+      var saved = JSON.parse(decodeURIComponent(raw));
+      if (!saved || typeof saved !== "object") return;
+      var games = data.games || [];
+      var ids = {}, pubs = {};
+      games.forEach(function (g) { ids[g.id] = true; if (g.publisher) pubs[g.publisher] = true; });
+      var arr = function (x) { return Array.isArray(x) ? x.filter(function (v) { return typeof v === "string"; }) : []; };
+      var uniq = function (x) { return x.filter(function (v, i) { return x.indexOf(v) === i; }); };
+      state.selectedPublishers = uniq(arr(saved.p).filter(function (v) { return pubs[v]; }));
+      state.selectedGames = uniq(arr(saved.i).filter(function (v) { return ids[v]; }));
+      state.hiddenGames = uniq(arr(saved.e).filter(function (v) { return ids[v] && state.selectedGames.indexOf(v) < 0; }));
+    } catch (e) {}
   }
 
   // ---------- state ----------
@@ -193,7 +226,7 @@
     all.setAttribute("aria-pressed", String(allActive));
     all.appendChild(el("span", "name", "全部"));
     all.appendChild(el("span", "count", String(c.releases.length)));
-    all.addEventListener("click", function () { state.selectedPublishers = []; render(); });
+    all.addEventListener("click", function () { state.selectedPublishers = []; saveFilters(); render(); });
     box.appendChild(all);
     c.publishers.forEach(function (p) {
       var active = c.activePublishers.indexOf(p) >= 0;
@@ -214,6 +247,7 @@
           state.selectedGames = state.selectedGames.filter(keep);
           state.hiddenGames = state.hiddenGames.filter(keep);
         }
+        saveFilters();
         render();
       });
       box.appendChild(b);
@@ -230,7 +264,7 @@
     all.setAttribute("aria-pressed", String(allActive));
     all.appendChild(el("span", "name", "全部"));
     all.appendChild(el("span", "count", String(c.publisherReleaseCount)));
-    all.addEventListener("click", function () { state.selectedGames = []; state.hiddenGames = []; render(); });
+    all.addEventListener("click", function () { state.selectedGames = []; state.hiddenGames = []; saveFilters(); render(); });
     box.appendChild(all);
     c.publisherGames.forEach(function (g) {
       var included = c.activeGames.indexOf(g.id) >= 0;
@@ -264,6 +298,7 @@
         else if (included) hid.push(g.id);              // 選中 → 隱藏
         state.selectedGames = sel;                      // 隱藏 → 中立
         state.hiddenGames = hid;
+        saveFilters();
         render();
       });
       box.appendChild(b);
@@ -504,6 +539,7 @@
       var s = srcById[g.id];
       if (s) { if (s.color && !g.color) g.color = s.color; if (s.cellTag && !g.cellTag) g.cellTag = s.cellTag; }
     });
+    restoreFilters();
     render();
   }).catch(function (err) {
     $("meta").textContent = "資料載入失敗：" + err.message;

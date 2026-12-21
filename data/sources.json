@@ -93,7 +93,8 @@
       "source": "https://www.takaratomy.co.jp/products/wixoss/product/",
       "releasePageHint": "https://www.takaratomy.co.jp/products/wixoss/product/",
       "removeOnOrAfter": "2027-03-01",
-      "note": "最後一彈為 2027-02-27，2027-03-01 起自動移出月曆與來源清單"
+      "note": "最後一彈為 2027-02-27，2027-03-01 起自動移出月曆與來源清單",
+      "cellTag": "WX"
     },
     {
       "id": "horobeat",
@@ -149,7 +150,7 @@
       "source": "https://www.onepiece-cardgame.com/products/",
       "releasePageHint": "https://www.onepiece-cardgame.com/products/",
       "color": "#f59e0b",
-      "cellTag": "ワンピ"
+      "cellTag": "OPCG"
     },
     {
       "id": "unionarena",
@@ -159,7 +160,7 @@
       "source": "https://www.unionarena-tcg.com/jp/products/",
       "releasePageHint": "https://www.unionarena-tcg.com/jp/products/",
       "color": "#22c55e",
-      "cellTag": "ユニアリ"
+      "cellTag": "UA"
     },
     {
       "id": "battlespirits",
@@ -169,7 +170,7 @@
       "source": "https://www.battlespirits.com/product/",
       "releasePageHint": "https://www.battlespirits.com/product/",
       "color": "#c084fc",
-      "cellTag": "バトスピ"
+      "cellTag": "BS"
     },
     {
       "id": "digimon",
@@ -179,7 +180,7 @@
       "source": "https://digimoncard.com/products/",
       "releasePageHint": "https://digimoncard.com/products/",
       "color": "#2563eb",
-      "cellTag": "デジカ"
+      "cellTag": "DCG"
     },
     {
       "id": "dbsfw",
@@ -199,7 +200,7 @@
       "source": "https://www.gundam-gcg.com/jp/products/list.php",
       "releasePageHint": "https://www.gundam-gcg.com/jp/products/list.php",
       "color": "#e879f9",
-      "cellTag": "ガンダム"
+      "cellTag": "GCG"
     },
     {
       "id": "naruto",
