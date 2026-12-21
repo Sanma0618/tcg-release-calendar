@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "description": "TCG 發售月曆的資料來源清單（武士道、タカラトミー、スクウェア・エニックス、バンダイ等）。之後新增其他 TCG 時，在 games 陣列加入一筆（id 需唯一，並填 publisher）即可，更新流程會依此清單逐一抓取官方商品頁。",
+  "scope": {
+    "language": "日本語版",
+    "windowFrom": "2026-12-01",
+    "windowTo": "2027-06-30",
+    "include": "卡牌商品（補充包、構築牌組、特殊卡牌套組）",
+    "exclude": "周邊商品（卡套、牌盒、墊板、收納盒等）"
+  },
+  "crossCheck": [
+    "https://bushiroad.com/products/productsnews",
+    "https://www.carddass.com/bcg/jp/"
+  ],
+  "games": [
+    {
+      "id": "vg",
+      "name": "ヴァンガード",
+      "shortName": "Vanguard",
+      "publisher": "Bushiroad",
+      "source": "https://cf-vanguard.com/",
+      "releasePageHint": "https://cf-vanguard.com/products/"
+    },
+    {
+      "id": "ws",
+      "name": "ヴァイスシュヴァルツ",
+      "shortName": "Weiß Schwarz",
+      "publisher": "Bushiroad",
+      "source": "https://ws-tcg.com/",
+      "releasePageHint": "https://ws-tcg.com/products/"
+    },
+    {
+      "id": "wsr",
+      "name": "ヴァイスシュヴァルツロゼ",
+      "shortName": "Weiß Schwarz Rose",
+      "publisher": "Bushiroad",
+      "source": "https://ws-rose.com/",
+      "releasePageHint": "https://ws-rose.com/products/"
+    },
+    {
+      "id": "sve",
+      "name": "Shadowverse EVOLVE",
+      "shortName": "Shadowverse EVOLVE",
+      "publisher": "Bushiroad",
+      "source": "https://shadowverse-evolve.com/",
+      "releasePageHint": "https://shadowverse-evolve.com/products/"
+    },
+    {
+      "id": "ll",
+      "name": "ラブライブ！",
+      "shortName": "Love Live!",
+      "publisher": "Bushiroad",
+      "source": "https://llofficial-cardgame.com/",
+      "releasePageHint": "https://llofficial-cardgame.com/products/ (商品一覧由 https://llofficial-cardgame.com/manage/card-list-user/products 以 JSON 載入)"
+    },
+    {
+      "id": "pw",
+      "name": "パルワールド",
+      "shortName": "Palworld",
+      "publisher": "Bushiroad",
+      "source": "https://palworld-official-cardgame.com/",
+      "releasePageHint": "https://palworld-official-cardgame.com/products/"
+    },
+    {
+      "id": "holo",
+      "name": "hololive",
+      "shortName": "hololive",
+      "publisher": "Bushiroad",
+      "source": "https://hololive-official-cardgame.com/",
+      "releasePageHint": "https://hololive-official-cardgame.com/products/"
+    },
+    {
+      "id": "god",
+      "name": "ゴジラ",
+      "shortName": "Godzilla",
+      "publisher": "Bushiroad",
+      "source": "https://godzilla-cardgame.com/",
+      "releasePageHint": "https://godzilla-cardgame.com/products/"
+    },
+    {
+      "id": "dm",
+      "name": "デュエル・マスターズ",
+      "shortName": "Duel Masters",
+      "publisher": "Takara Tomy",
+      "source": "https://dm.takaratomy.co.jp/product/",
+      "releasePageHint": "https://dm.takaratomy.co.jp/product/（分類：/product/expansion/ 拡張パック、/product/deck/ デッキ、/product/kamiart/ 神アート、/product/others/）"
+    },
+    {
+      "id": "wixoss",
+      "name": "WIXOSS",
+      "shortName": "WIXOSS",
+      "publisher": "Takara Tomy",
+      "source": "https://www.takaratomy.co.jp/products/wixoss/product/",
+      "releasePageHint": "https://www.takaratomy.co.jp/products/wixoss/product/",
+      "removeOnOrAfter": "2027-03-01",
+      "note": "最後一彈為 2027-02-27，2027-03-01 起自動移出月曆與來源清單"
+    },
+    {
+      "id": "horobeat",
+      "name": "ホロビートカードゲーム",
+      "shortName": "Horobeat",
+      "publisher": "Takara Tomy",
+      "source": "https://www.takaratomy.co.jp/products/horobeat-cardgame/product/",
+      "releasePageHint": "https://www.takaratomy.co.jp/products/horobeat-cardgame/product/"
+    },
+    {
+      "id": "nijisanji",
+      "name": "にじさんじ 7 Colors Card Game",
+      "shortName": "NIJISANJI 7 Colors",
+      "publisher": "Takara Tomy",
+      "source": "https://www.takaratomy.co.jp/products/nijisanji-7colors/products/",
+      "releasePageHint": "https://www.takaratomy.co.jp/products/nijisanji-7colors/products/"
+    },
+    {
+      "id": "conan",
+      "name": "名探偵コナンカードゲーム",
+      "shortName": "Detective Conan",
+      "publisher": "Takara Tomy",
+      "source": "https://www.takaratomy.co.jp/products/conan-cardgame/",
+      "releasePageHint": "https://www.takaratomy.co.jp/products/conan-cardgame/products/",
+      "color": "#d946ef",
+      "cellTag": "コナン"
+    },
+    {
+      "id": "haikyu",
+      "name": "ハイキュー!!バボカ!!BREAK",
+      "shortName": "Haikyu!! Vobaca!! BREAK",
+      "publisher": "Takara Tomy",
+      "source": "https://www.takaratomy.co.jp/products/haikyuvobacabreak/",
+      "releasePageHint": "https://www.takaratomy.co.jp/products/haikyuvobacabreak/product/",
+      "color": "#0ea5e9",
+      "cellTag": "ハイキュー"
+    },
+    {
+      "id": "fftcg",
+      "name": "FF-TCG",
+      "shortName": "FF-TCG",
+      "publisher": "Square Enix",
+      "source": "https://www.square-enix-shop.com/jp/ff-tcg/products/index.html",
+      "releasePageHint": "https://www.square-enix-shop.com/jp/ff-tcg/news/fftcg_2027_schedule.html（另有 fftcg_2026_schedule.html）",
+      "color": "#94a3b8",
+      "cellTag": "FFTCG"
+    },
+    {
+      "id": "onepiece",
+      "name": "ONE PIECEカードゲーム",
+      "shortName": "ONE PIECE Card Game",
+      "publisher": "BANDAI",
+      "source": "https://www.onepiece-cardgame.com/products/",
+      "releasePageHint": "https://www.onepiece-cardgame.com/products/",
+      "color": "#f59e0b",
+      "cellTag": "ワンピ"
+    },
+    {
+      "id": "unionarena",
+      "name": "UNION ARENA",
+      "shortName": "UNION ARENA",
+      "publisher": "BANDAI",
+      "source": "https://www.unionarena-tcg.com/jp/products/",
+      "releasePageHint": "https://www.unionarena-tcg.com/jp/products/",
+      "color": "#22c55e",
+      "cellTag": "ユニアリ"
+    },
+    {
+      "id": "battlespirits",
+      "name": "バトルスピリッツ",
+      "shortName": "Battle Spirits",
+      "publisher": "BANDAI",
+      "source": "https://www.battlespirits.com/product/",
+      "releasePageHint": "https://www.battlespirits.com/product/",
+      "color": "#c084fc",
+      "cellTag": "バトスピ"
+    },
+    {
+      "id": "digimon",
+      "name": "デジモンカードゲーム",
+      "shortName": "Digimon Card Game",
+      "publisher": "BANDAI",
+      "source": "https://digimoncard.com/products/",
+      "releasePageHint": "https://digimoncard.com/products/",
+      "color": "#2563eb",
+      "cellTag": "デジカ"
+    },
+    {
+      "id": "dbsfw",
+      "name": "ドラゴンボールスーパーカードゲーム フュージョンワールド",
+      "shortName": "Dragon Ball Super Card Game Fusion World",
+      "publisher": "BANDAI",
+      "source": "https://www.dbs-cardgame.com/fw/jp/products/",
+      "releasePageHint": "https://www.dbs-cardgame.com/fw/jp/products/（入口 https://www.dbs-cardgame.com/ 分為 /fw/ フュージョンワールド 與 /ms/ MASTERS；MASTERS 無日本語版）",
+      "color": "#b91c1c",
+      "cellTag": "DBFW"
+    },
+    {
+      "id": "gundam",
+      "name": "ガンダムカードゲーム",
+      "shortName": "Gundam Card Game",
+      "publisher": "BANDAI",
+      "source": "https://www.gundam-gcg.com/jp/products/list.php",
+      "releasePageHint": "https://www.gundam-gcg.com/jp/products/list.php",
+      "color": "#e879f9",
+      "cellTag": "ガンダム"
+    },
+    {
+      "id": "naruto",
+      "name": "NARUTOカードゲーム",
+      "shortName": "NARUTO Card Game",
+      "publisher": "BANDAI",
+      "source": "https://www.naruto-cardgame.com/jp/products/",
+      "releasePageHint": "https://www.naruto-cardgame.com/jp/products/",
+      "color": "#fcd34d",
+      "cellTag": "ナルト"
+    }
+  ]
+}

@@ -1,0 +1,865 @@
+{
+  "updatedAt": "2026-12-21 14:36 (UTC+8)",
+  "games": [
+    {
+      "id": "vg",
+      "name": "ヴァンガード",
+      "shortName": "Vanguard",
+      "publisher": "Bushiroad",
+      "source": "https://cf-vanguard.com/"
+    },
+    {
+      "id": "ws",
+      "name": "ヴァイスシュヴァルツ",
+      "shortName": "Weiß Schwarz",
+      "publisher": "Bushiroad",
+      "source": "https://ws-tcg.com/"
+    },
+    {
+      "id": "wsr",
+      "name": "ヴァイスシュヴァルツロゼ",
+      "shortName": "Weiß Schwarz Rose",
+      "publisher": "Bushiroad",
+      "source": "https://ws-rose.com/"
+    },
+    {
+      "id": "sve",
+      "name": "Shadowverse EVOLVE",
+      "shortName": "Shadowverse EVOLVE",
+      "publisher": "Bushiroad",
+      "source": "https://shadowverse-evolve.com/"
+    },
+    {
+      "id": "ll",
+      "name": "ラブライブ！",
+      "shortName": "Love Live!",
+      "publisher": "Bushiroad",
+      "source": "https://llofficial-cardgame.com/"
+    },
+    {
+      "id": "pw",
+      "name": "パルワールド",
+      "shortName": "Palworld",
+      "publisher": "Bushiroad",
+      "source": "https://palworld-official-cardgame.com/"
+    },
+    {
+      "id": "holo",
+      "name": "hololive",
+      "shortName": "hololive",
+      "publisher": "Bushiroad",
+      "source": "https://hololive-official-cardgame.com/"
+    },
+    {
+      "id": "god",
+      "name": "ゴジラ",
+      "shortName": "Godzilla",
+      "publisher": "Bushiroad",
+      "source": "https://godzilla-cardgame.com/"
+    },
+    {
+      "id": "dm",
+      "name": "デュエル・マスターズ",
+      "shortName": "Duel Masters",
+      "publisher": "Takara Tomy",
+      "source": "https://dm.takaratomy.co.jp/product/"
+    },
+    {
+      "id": "wixoss",
+      "name": "WIXOSS",
+      "shortName": "WIXOSS",
+      "publisher": "Takara Tomy",
+      "source": "https://www.takaratomy.co.jp/products/wixoss/product/"
+    },
+    {
+      "id": "horobeat",
+      "name": "ホロビートカードゲーム",
+      "shortName": "Horobeat",
+      "publisher": "Takara Tomy",
+      "source": "https://www.takaratomy.co.jp/products/horobeat-cardgame/product/"
+    },
+    {
+      "id": "nijisanji",
+      "name": "にじさんじ 7 Colors Card Game",
+      "shortName": "NIJISANJI 7 Colors",
+      "publisher": "Takara Tomy",
+      "source": "https://www.takaratomy.co.jp/products/nijisanji-7colors/products/"
+    },
+    {
+      "id": "conan",
+      "name": "名探偵コナンカードゲーム",
+      "shortName": "Detective Conan",
+      "publisher": "Takara Tomy",
+      "source": "https://www.takaratomy.co.jp/products/conan-cardgame/"
+    },
+    {
+      "id": "haikyu",
+      "name": "ハイキュー!!バボカ!!BREAK",
+      "shortName": "Haikyu!! Vobaca!! BREAK",
+      "publisher": "Takara Tomy",
+      "source": "https://www.takaratomy.co.jp/products/haikyuvobacabreak/"
+    },
+    {
+      "id": "fftcg",
+      "name": "FF-TCG",
+      "shortName": "FF-TCG",
+      "publisher": "Square Enix",
+      "source": "https://www.square-enix-shop.com/jp/ff-tcg/products/index.html"
+    },
+    {
+      "id": "onepiece",
+      "name": "ONE PIECEカードゲーム",
+      "shortName": "ONE PIECE Card Game",
+      "publisher": "BANDAI",
+      "source": "https://www.onepiece-cardgame.com/products/"
+    },
+    {
+      "id": "unionarena",
+      "name": "UNION ARENA",
+      "shortName": "UNION ARENA",
+      "publisher": "BANDAI",
+      "source": "https://www.unionarena-tcg.com/jp/products/"
+    },
+    {
+      "id": "battlespirits",
+      "name": "バトルスピリッツ",
+      "shortName": "Battle Spirits",
+      "publisher": "BANDAI",
+      "source": "https://www.battlespirits.com/product/"
+    },
+    {
+      "id": "digimon",
+      "name": "デジモンカードゲーム",
+      "shortName": "Digimon Card Game",
+      "publisher": "BANDAI",
+      "source": "https://digimoncard.com/products/"
+    },
+    {
+      "id": "dbsfw",
+      "name": "ドラゴンボールスーパーカードゲーム フュージョンワールド",
+      "shortName": "Dragon Ball Super Card Game Fusion World",
+      "publisher": "BANDAI",
+      "source": "https://www.dbs-cardgame.com/fw/jp/products/"
+    },
+    {
+      "id": "gundam",
+      "name": "ガンダムカードゲーム",
+      "shortName": "Gundam Card Game",
+      "publisher": "BANDAI",
+      "source": "https://www.gundam-gcg.com/jp/products/list.php"
+    },
+    {
+      "id": "naruto",
+      "name": "NARUTOカードゲーム",
+      "shortName": "NARUTO Card Game",
+      "publisher": "BANDAI",
+      "source": "https://www.naruto-cardgame.com/jp/products/"
+    }
+  ],
+  "releases": [
+    {
+      "date": "2026-12-05",
+      "game": "digimon",
+      "gameName": "デジモンカードゲーム",
+      "product": "ブースターパック IGNITION OF X【BT-27】",
+      "note": "日本語版",
+      "source": "https://digimoncard.com/products/pack/ver27/"
+    },
+    {
+      "date": "2026-12-05",
+      "game": "digimon",
+      "gameName": "デジモンカードゲーム",
+      "product": "スターターデッキ DIGIMON ALYSION ルビウスドラモン【ST-25】",
+      "note": "日本語版",
+      "source": "https://digimoncard.com/products/deck/st25-26/"
+    },
+    {
+      "date": "2026-12-05",
+      "game": "digimon",
+      "gameName": "デジモンカードゲーム",
+      "product": "スターターデッキ DIGIMON ALYSION ユキナモン【ST-26】",
+      "note": "日本語版",
+      "source": "https://digimoncard.com/products/deck/st25-26/"
+    },
+    {
+      "date": "2026-12-11",
+      "game": "ws",
+      "gameName": "ヴァイスシュヴァルツ",
+      "product": "トライアルデッキ「魔法少女ノ魔女裁判」",
+      "note": "日本語版",
+      "source": "https://ws-tcg.com/products/mjs_td_ws/"
+    },
+    {
+      "date": "2026-12-11",
+      "game": "god",
+      "gameName": "ゴジラ",
+      "product": "ブースターパック『君臨するゼロ』",
+      "note": "日本語版",
+      "source": "https://godzilla-cardgame.com/products/bp05/"
+    },
+    {
+      "date": "2026-12-11",
+      "game": "unionarena",
+      "gameName": "UNION ARENA",
+      "product": "ブースターパック ウマ娘 プリティーダービー",
+      "note": "日本語版",
+      "source": "https://www.unionarena-tcg.com/jp/products/boosters/upd-1.php"
+    },
+    {
+      "date": "2026-12-11",
+      "game": "unionarena",
+      "gameName": "UNION ARENA",
+      "product": "スタートデッキ ウマ娘 プリティーダービー",
+      "note": "日本語版",
+      "source": "https://www.unionarena-tcg.com/jp/products/decks/upd-1.php"
+    },
+    {
+      "date": "2026-12-11",
+      "game": "unionarena",
+      "gameName": "UNION ARENA",
+      "product": "NEW CARD SELECTION 僕のヒーローアカデミア",
+      "note": "日本語版",
+      "source": "https://www.unionarena-tcg.com/jp/products/other/new_card_selection/mha.php"
+    },
+    {
+      "date": "2026-12-12",
+      "game": "dbsfw",
+      "gameName": "ドラゴンボールスーパーカードゲーム フュージョンワールド",
+      "product": "ブースターパック REACH THE GOD [FB12]",
+      "note": "日本語版",
+      "source": "https://www.dbs-cardgame.com/fw/jp/products/01_477.html"
+    },
+    {
+      "date": "2026-12-12",
+      "game": "dbsfw",
+      "gameName": "ドラゴンボールスーパーカードゲーム フュージョンワールド",
+      "product": "スタートデッキ 地球育ちのサイヤ人[FS13]",
+      "note": "日本語版",
+      "source": "https://www.dbs-cardgame.com/fw/jp/products/01_478.html"
+    },
+    {
+      "date": "2026-12-12",
+      "game": "dbsfw",
+      "gameName": "ドラゴンボールスーパーカードゲーム フュージョンワールド",
+      "product": "スタートデッキ サイヤ人の王子[FS14]",
+      "note": "日本語版",
+      "source": "https://www.dbs-cardgame.com/fw/jp/products/01_479.html"
+    },
+    {
+      "date": "2026-12-18",
+      "game": "vg",
+      "gameName": "ヴァンガード",
+      "product": "スペシャルシリーズ「トリプルドライブブースター Dクライマックス」",
+      "note": "日本語版",
+      "source": "https://cf-vanguard.com/products/booster/dz-ss23/"
+    },
+    {
+      "date": "2026-12-18",
+      "game": "ws",
+      "gameName": "ヴァイスシュヴァルツ",
+      "product": "プレミアムブースター「超かぐや姫！」",
+      "note": "日本語版",
+      "source": "https://ws-tcg.com/products/cpk_pb/"
+    },
+    {
+      "date": "2026-12-18",
+      "game": "wsr",
+      "gameName": "ヴァイスシュヴァルツロゼ",
+      "product": "ブースターパック「ぱれっと」",
+      "note": "日本語版",
+      "source": "https://ws-rose.com/products/plt"
+    },
+    {
+      "date": "2026-12-18",
+      "game": "pw",
+      "gameName": "パルワールド",
+      "product": "トライアルデッキ「果てなき飛翔 レッド・グリーン」「果てなき飛翔 ブルー・パープル」",
+      "note": "日本語版",
+      "source": "https://palworld-official-cardgame.com/products/td03"
+    },
+    {
+      "date": "2026-12-18",
+      "game": "holo",
+      "gameName": "hololive",
+      "product": "ブースターパック「グローリー・エコー」",
+      "note": "日本語版",
+      "source": "https://hololive-official-cardgame.com/products/post/glory-echo/"
+    },
+    {
+      "date": "2026-12-19",
+      "game": "ll",
+      "gameName": "ラブライブ！",
+      "product": "プレミアムブースター「ラブライブ！サンシャイン!! DUO」",
+      "note": "日本語版",
+      "source": "https://llofficial-cardgame.com/products/pbls_duo/"
+    },
+    {
+      "date": "2026-12-19",
+      "game": "dm",
+      "gameName": "デュエル・マスターズ",
+      "product": "拡張パック DM26-RP4 逆札篇 第4弾 邪神vs邪神Ⅲ ～ピース・オブ・ジ・アビス～",
+      "note": "日本語版",
+      "source": "https://dm.takaratomy.co.jp/product/dm26rp4/"
+    },
+    {
+      "date": "2026-12-19",
+      "game": "onepiece",
+      "gameName": "ONE PIECEカードゲーム",
+      "product": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+      "note": "日本語版",
+      "source": "https://www.onepiece-cardgame.com/products/st37.html"
+    },
+    {
+      "date": "2026-12-19",
+      "game": "onepiece",
+      "gameName": "ONE PIECEカードゲーム",
+      "product": "スタートデッキ バロックワークス【ST-38】",
+      "note": "日本語版",
+      "source": "https://www.onepiece-cardgame.com/products/st38.html"
+    },
+    {
+      "date": "2026-12-19",
+      "game": "battlespirits",
+      "gameName": "バトルスピリッツ",
+      "product": "[26RSD11]アニメスターター 蒼風の剣豪",
+      "note": "日本語版",
+      "source": "https://www.battlespirits.com/product/starter/starter-26rsd11.php"
+    },
+    {
+      "date": "2026-12-25",
+      "game": "ws",
+      "gameName": "ヴァイスシュヴァルツ",
+      "product": "ブースターパック「アズールレーン Vol.3」",
+      "note": "日本語版",
+      "source": "https://ws-tcg.com/products/azl_vol3_bp/"
+    },
+    {
+      "date": "2026-12-26",
+      "game": "nijisanji",
+      "gameName": "にじさんじ 7 Colors Card Game",
+      "product": "ブースターパック COLORS IGNITION 虹の幕開け",
+      "note": "日本語版",
+      "source": "https://www.takaratomy.co.jp/products/nijisanji-7colors/products/njbp01/"
+    },
+    {
+      "date": "2026-12-26",
+      "game": "nijisanji",
+      "gameName": "にじさんじ 7 Colors Card Game",
+      "product": "スターターデッキ 月ノ美兎・葛葉・笹木咲・加賀美ハヤト",
+      "note": "日本語版",
+      "source": "https://www.takaratomy.co.jp/products/nijisanji-7colors/products/njsd01-04/"
+    },
+    {
+      "date": "2026-12-26",
+      "game": "battlespirits",
+      "gameName": "バトルスピリッツ",
+      "product": "[26RCB02]コラボブースター アイカツ！ 新たなる煌めき",
+      "note": "日本語版",
+      "source": "https://www.battlespirits.com/product/booster/booster-26rcb02.php"
+    },
+    {
+      "date": "2026-12-26",
+      "game": "battlespirits",
+      "gameName": "バトルスピリッツ",
+      "product": "[26RSD12]コラボスターター アイカツ！スタンダードステージ！",
+      "note": "日本語版",
+      "source": "https://www.battlespirits.com/product/starter/starter-26rsd12.php"
+    },
+    {
+      "date": "2027-01-15",
+      "game": "ws",
+      "gameName": "ヴァイスシュヴァルツ",
+      "product": "ブースターパック「新日本プロレス×AEW：Forbidden Door」",
+      "note": "日本語版",
+      "source": "https://ws-tcg.com/products/bpfd/"
+    },
+    {
+      "date": "2027-01-15",
+      "game": "ws",
+      "gameName": "ヴァイスシュヴァルツ",
+      "product": "トライアルデッキ「新日本プロレス：Forbidden Door」",
+      "note": "日本語版",
+      "source": "https://ws-tcg.com/products/tdfdnjpw/"
+    },
+    {
+      "date": "2027-01-15",
+      "game": "ws",
+      "gameName": "ヴァイスシュヴァルツ",
+      "product": "トライアルデッキ「AEW：Forbidden Door」",
+      "note": "日本語版",
+      "source": "https://ws-tcg.com/products/tdfdaew/"
+    },
+    {
+      "date": "2027-01-15",
+      "game": "unionarena",
+      "gameName": "UNION ARENA",
+      "product": "ブースターパック いちご100%",
+      "note": "日本語版",
+      "source": "https://www.unionarena-tcg.com/jp/products/boosters/icg-1.php"
+    },
+    {
+      "date": "2027-01-16",
+      "game": "horobeat",
+      "gameName": "ホロビートカードゲーム",
+      "product": "拡張パック第二弾 双重合身（ダブルオーバービート） HB-BP02",
+      "note": "日本語版",
+      "source": "https://www.takaratomy.co.jp/products/horobeat-cardgame/product/hb-bp02/"
+    },
+    {
+      "date": "2027-01-16",
+      "game": "horobeat",
+      "gameName": "ホロビートカードゲーム",
+      "product": "スタートデッキ 八十雲 青 HB-SD03",
+      "note": "日本語版",
+      "source": "https://www.takaratomy.co.jp/products/horobeat-cardgame/product/hb-sd03/"
+    },
+    {
+      "date": "2027-01-16",
+      "game": "dbsfw",
+      "gameName": "ドラゴンボールスーパーカードゲーム フュージョンワールド",
+      "product": "STORY BOOSTER 02 [ST02]",
+      "note": "日本語版",
+      "source": "https://www.dbs-cardgame.com/fw/jp/products/01_544.html"
+    },
+    {
+      "date": "2027-01-22",
+      "game": "vg",
+      "gameName": "ヴァンガード",
+      "product": "ぶっちぎりスタートデッキ「導夢アルカ」「月導ヨル」",
+      "note": "日本語版",
+      "source": "https://cf-vanguard.com/products/trial/vl-ss01/"
+    },
+    {
+      "date": "2027-01-22",
+      "game": "ws",
+      "gameName": "ヴァイスシュヴァルツ",
+      "product": "プレミアムブースター「お兄ちゃんはおしまい！」",
+      "note": "日本語版",
+      "source": "https://ws-tcg.com/products/ono_pb/"
+    },
+    {
+      "date": "2027-01-22",
+      "game": "fftcg",
+      "gameName": "FF-TCG",
+      "product": "アニバーサリーコレクションセット2027 （Anniversary Collection Set 2027）",
+      "note": "日本語版",
+      "source": "https://www.square-enix-shop.com/jp/ff-tcg/news/fftcg_2027_schedule.html#ACS2027"
+    },
+    {
+      "date": "2027-01-23",
+      "game": "dm",
+      "gameName": "デュエル・マスターズ",
+      "product": "拡張パック DM26-EX6 感謝大爆発デュエナマイトパック",
+      "note": "日本語版",
+      "source": "https://dm.takaratomy.co.jp/product/dm26ex6/"
+    },
+    {
+      "date": "2027-01-23",
+      "game": "battlespirits",
+      "gameName": "バトルスピリッツ",
+      "product": "[26RBS04]炎空の騎帝",
+      "note": "日本語版",
+      "source": "https://www.battlespirits.com/product/booster/booster-26rbs04.php"
+    },
+    {
+      "date": "2027-01-23",
+      "game": "digimon",
+      "gameName": "デジモンカードゲーム",
+      "product": "エクストラブースター MALEVOLENT VII【EX-14】",
+      "note": "日本語版",
+      "source": "https://digimoncard.com/products/pack/ex-14/"
+    },
+    {
+      "date": "2027-01-29",
+      "game": "ws",
+      "gameName": "ヴァイスシュヴァルツ",
+      "product": "ブースターパック「魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance」",
+      "note": "日本語版",
+      "source": "https://ws-tcg.com/products/ngb_bp/"
+    },
+    {
+      "date": "2027-01-29",
+      "game": "sve",
+      "gameName": "Shadowverse EVOLVE",
+      "product": "ブースターパック「舞い踊る六華」",
+      "note": "日本語版",
+      "source": "https://shadowverse-evolve.com/products/bp23/"
+    },
+    {
+      "date": "2027-01-29",
+      "game": "unionarena",
+      "gameName": "UNION ARENA",
+      "product": "ブースターパック 魔法科高校の劣等生",
+      "note": "日本語版",
+      "source": "https://www.unionarena-tcg.com/jp/products/boosters/mkr-1.php"
+    },
+    {
+      "date": "2027-01-30",
+      "game": "pw",
+      "gameName": "パルワールド",
+      "product": "ブースターパック第3弾「果てなき飛翔」",
+      "note": "日本語版（原定 1/29，官方延期至 1/30）",
+      "source": "https://palworld-official-cardgame.com/products/bp03"
+    },
+    {
+      "date": "2027-01-30",
+      "game": "conan",
+      "gameName": "名探偵コナンカードゲーム",
+      "product": "EXパック CT-EXP01「PREMIUM MYSTERY BEST」",
+      "note": "日本語版",
+      "source": "https://www.takaratomy.co.jp/products/conan-cardgame/product/ct-exp01"
+    },
+    {
+      "date": "2027-01-30",
+      "game": "onepiece",
+      "gameName": "ONE PIECEカードゲーム",
+      "product": "エクストラブースター EAST BLUE【EB-06】",
+      "note": "日本語版",
+      "source": "https://www.onepiece-cardgame.com/products/eb06.html"
+    },
+    {
+      "date": "2027-01-30",
+      "game": "gundam",
+      "gameName": "ガンダムカードゲーム",
+      "product": "ブースターパック Blazing Fist [GD07]",
+      "note": "日本語版",
+      "source": "https://www.gundam-gcg.com/jp/products/gd07.html"
+    },
+    {
+      "date": "2027-02-05",
+      "game": "vg",
+      "gameName": "ヴァンガード",
+      "product": "ブースターパック「魔導降臨」",
+      "note": "日本語版",
+      "source": "https://cf-vanguard.com/products/booster/vl-bt01/"
+    },
+    {
+      "date": "2027-02-05",
+      "game": "wsr",
+      "gameName": "ヴァイスシュヴァルツロゼ",
+      "product": "ブースターパック「ネコぱら セカイコネクト/ラブプロジェクト」",
+      "note": "日本語版",
+      "source": "https://ws-rose.com/products/nkp"
+    },
+    {
+      "date": "2027-02-12",
+      "game": "ws",
+      "gameName": "ヴァイスシュヴァルツ",
+      "product": "ブースターパック「魔法少女ノ魔女裁判」",
+      "note": "日本語版",
+      "source": "https://ws-tcg.com/products/mjs_bp_ws/"
+    },
+    {
+      "date": "2027-02-12",
+      "game": "holo",
+      "gameName": "hololive",
+      "product": "ハイパフォーマンスデッキ 推し 響咲リオナ／推し 桃鈴ねね",
+      "note": "日本語版",
+      "source": "https://hololive-official-cardgame.com/products/post/sd_hpd/"
+    },
+    {
+      "date": "2027-02-12",
+      "game": "unionarena",
+      "gameName": "UNION ARENA",
+      "product": "ブースターパック 『ジョジョの奇妙な冒険』シリーズ",
+      "note": "日本語版",
+      "source": "https://www.unionarena-tcg.com/jp/products/boosters/jba-1.php"
+    },
+    {
+      "date": "2027-02-12",
+      "game": "unionarena",
+      "gameName": "UNION ARENA",
+      "product": "スタートデッキ 『ジョジョの奇妙な冒険』シリーズ",
+      "note": "日本語版",
+      "source": "https://www.unionarena-tcg.com/jp/products/decks/jba-1.php"
+    },
+    {
+      "date": "2027-02-12",
+      "game": "dbsfw",
+      "gameName": "ドラゴンボールスーパーカードゲーム フュージョンワールド",
+      "product": "【公認店限定】正しい心を持ったサイヤ人セット",
+      "note": "日本語版",
+      "source": "https://www.dbs-cardgame.com/fw/jp/products/01_568.html"
+    },
+    {
+      "date": "2027-02-26",
+      "game": "ws",
+      "gameName": "ヴァイスシュヴァルツ",
+      "product": "ブースターパック「MyGO!!!!! × Ave Mujica Vol.2」",
+      "note": "日本語版",
+      "source": "https://ws-tcg.com/products/bd_mmvol2_bp/"
+    },
+    {
+      "date": "2027-02-26",
+      "game": "unionarena",
+      "gameName": "UNION ARENA",
+      "product": "ブースターパック 君のことが大大大大大好きな100人の彼女 Vol.2",
+      "note": "日本語版",
+      "source": "https://www.unionarena-tcg.com/jp/products/boosters/ex_rly.php"
+    },
+    {
+      "date": "2027-02-27",
+      "game": "ll",
+      "gameName": "ラブライブ！",
+      "product": "ブースターパック Anniversary 2027",
+      "note": "日本語版",
+      "source": "https://llofficial-cardgame.com/products/anniversary2027/"
+    },
+    {
+      "date": "2027-02-27",
+      "game": "ll",
+      "gameName": "ラブライブ！",
+      "product": "Anniversaryデッキ vol.1 Heart Shooters / vol.2 Deep Flowers",
+      "note": "日本語版",
+      "source": "https://llofficial-cardgame.com/products/ad01-heartshooters/"
+    },
+    {
+      "date": "2027-02-27",
+      "game": "wixoss",
+      "gameName": "WIXOSS",
+      "product": "拡張パック「THANK YOU FOR SELECTOR」",
+      "note": "日本語版（官方公告為最終新擴充包，之後停止推出新商品）",
+      "source": "https://www.takaratomy.co.jp/products/wixoss/product/wx26_sp/"
+    },
+    {
+      "date": "2027-02-27",
+      "game": "haikyu",
+      "gameName": "ハイキュー!!バボカ!!BREAK",
+      "product": "ブースターパック HV-P05 陸VS空",
+      "note": "日本語版",
+      "source": "https://www.takaratomy.co.jp/products/haikyuvobacabreak/product/HV-P05.html"
+    },
+    {
+      "date": "2027-02-27",
+      "game": "onepiece",
+      "gameName": "ONE PIECEカードゲーム",
+      "product": "ブースターパック 応答せよ、世界【OP-19】",
+      "note": "日本語版",
+      "source": "https://www.onepiece-cardgame.com/products/op19.html"
+    },
+    {
+      "date": "2027-02-27",
+      "game": "battlespirits",
+      "gameName": "バトルスピリッツ",
+      "product": "[26RCB03]コラボブースター 学園アイドルマスター 輝けるアイドル",
+      "note": "日本語版",
+      "source": "https://www.battlespirits.com/product/booster/booster-26rcb03.php"
+    },
+    {
+      "date": "2027-02-27",
+      "game": "battlespirits",
+      "gameName": "バトルスピリッツ",
+      "product": "[26RSD13]コラボスターター 学園アイドルマスター 始まりのステップ",
+      "note": "日本語版",
+      "source": "https://www.battlespirits.com/product/starter/starter-26rsd13.php"
+    },
+    {
+      "date": "2027-02-27",
+      "game": "gundam",
+      "gameName": "ガンダムカードゲーム",
+      "product": "ブースターパック Cosmic Crisis [EB02]",
+      "note": "日本語版",
+      "source": "https://www.gundam-gcg.com/jp/products/eb02.html"
+    },
+    {
+      "date": "2027-03-05",
+      "game": "wsr",
+      "gameName": "ヴァイスシュヴァルツロゼ",
+      "product": "ブースターパック「ゆずソフト Vol.2」",
+      "note": "日本語版",
+      "source": "https://ws-rose.com/products/yuz2"
+    },
+    {
+      "date": "2027-03-06",
+      "game": "digimon",
+      "gameName": "デジモンカードゲーム",
+      "product": "ブースターパック ABYSS OF X【BT-28】",
+      "note": "日本語版",
+      "source": "https://digimoncard.com/products/pack/ver28/"
+    },
+    {
+      "date": "2027-03-06",
+      "game": "digimon",
+      "gameName": "デジモンカードゲーム",
+      "product": "アドバンスデッキ ディアボロモン【ST-27】",
+      "note": "日本語版",
+      "source": "https://digimoncard.com/products/deck/st-27/"
+    },
+    {
+      "date": "2027-03-12",
+      "game": "unionarena",
+      "gameName": "UNION ARENA",
+      "product": "ブースターパック 涼宮ハルヒの憂鬱",
+      "note": "日本語版",
+      "source": "https://www.unionarena-tcg.com/jp/products/boosters/shs-1.php"
+    },
+    {
+      "date": "2027-03-13",
+      "game": "dbsfw",
+      "gameName": "ドラゴンボールスーパーカードゲーム フュージョンワールド",
+      "product": "ブースターパック SUPER AWAKENING [FB13]",
+      "note": "日本語版",
+      "source": "https://www.dbs-cardgame.com/fw/jp/products/01_577.html"
+    },
+    {
+      "date": "2027-03-13",
+      "game": "dbsfw",
+      "gameName": "ドラゴンボールスーパーカードゲーム フュージョンワールド",
+      "product": "スタートデッキEX 超覚醒の閃光[FS15]",
+      "note": "日本語版",
+      "source": "https://www.dbs-cardgame.com/fw/jp/products/01_576.html"
+    },
+    {
+      "date": "2027-03-26",
+      "game": "ws",
+      "gameName": "ヴァイスシュヴァルツ",
+      "product": "ブースターパック「楽園追放」",
+      "note": "日本語版",
+      "source": "https://ws-tcg.com/products/ret_wsbp/"
+    },
+    {
+      "date": "2027-03-26",
+      "game": "ws",
+      "gameName": "ヴァイスシュヴァルツ",
+      "product": "トライアルデッキ「楽園追放 心のレゾナンス」",
+      "note": "日本語版",
+      "source": "https://ws-tcg.com/products/ret_wstd/"
+    },
+    {
+      "date": "2027-03-26",
+      "game": "fftcg",
+      "gameName": "FF-TCG",
+      "product": "ブースターパック 英雄の交響曲 （Booster Pack Symphony of Heroes）",
+      "note": "日本語版",
+      "source": "https://www.square-enix-shop.com/jp/ff-tcg/news/fftcg_2027_schedule.html#opus31"
+    },
+    {
+      "date": "2027-03-27",
+      "game": "pw",
+      "gameName": "パルワールド",
+      "product": "アップグレードセット Vol.1",
+      "note": "日本語版",
+      "source": "https://palworld-official-cardgame.com/products/ex01"
+    },
+    {
+      "date": "2027-03-27",
+      "game": "battlespirits",
+      "gameName": "バトルスピリッツ",
+      "product": "[26REB01]ドリームブースター パワーオブリザレクション",
+      "note": "日本語版",
+      "source": "https://www.battlespirits.com/product/booster/booster-26reb01.php"
+    },
+    {
+      "date": "2027-04-10",
+      "game": "naruto",
+      "gameName": "NARUTOカードゲーム",
+      "product": "リミテッドスターターセット うずまきナルト&うちはサスケ",
+      "note": "日本語版",
+      "source": "https://www.naruto-cardgame.com/jp/products/decks/starter-set.php"
+    },
+    {
+      "date": "2027-04-17",
+      "game": "battlespirits",
+      "gameName": "バトルスピリッツ",
+      "product": "[27RBS01]焔皇の輪廻",
+      "note": "日本語版",
+      "source": "https://www.battlespirits.com/product/booster/booster-27rbs01.php"
+    },
+    {
+      "date": "2027-04-17",
+      "game": "gundam",
+      "gameName": "ガンダムカードゲーム",
+      "product": "スタートデッキ Unicorn Awakening [ST15]",
+      "note": "日本語版",
+      "source": "https://www.gundam-gcg.com/jp/products/st15.html"
+    },
+    {
+      "date": "2027-04-23",
+      "game": "unionarena",
+      "gameName": "UNION ARENA",
+      "product": "ブースターパック 「青春ブタ野郎」シリーズ",
+      "note": "日本語版",
+      "source": "https://www.unionarena-tcg.com/jp/products/boosters/sbs-1.php"
+    },
+    {
+      "date": "2027-04-24",
+      "game": "ll",
+      "gameName": "ラブライブ！",
+      "product": "プレミアムブースター ラブライブ！蓮ノ空女学院スクールアイドルクラブ DUO",
+      "note": "日本語版",
+      "source": "https://llofficial-cardgame.com/products/pbllhs_duo/"
+    },
+    {
+      "date": "2027-04-24",
+      "game": "onepiece",
+      "gameName": "ONE PIECEカードゲーム",
+      "product": "プレミアムエクストラブースター 夢の一枚【PEB-01】",
+      "note": "日本語版",
+      "source": "https://www.onepiece-cardgame.com/products/peb01.html"
+    },
+    {
+      "date": "2027-04-24",
+      "game": "gundam",
+      "gameName": "ガンダムカードゲーム",
+      "product": "ブースターパック Astral Brightness [GD08]",
+      "note": "日本語版",
+      "source": "https://www.gundam-gcg.com/jp/products/gd08.html"
+    },
+    {
+      "date": "2027-04-30",
+      "game": "ws",
+      "gameName": "ヴァイスシュヴァルツ",
+      "product": "トライアルデッキ＆ブースターパック「プリンセスコネクト！Re:Dive」",
+      "note": "日本語版",
+      "source": "https://ws-tcg.com/products/prd_bp3/"
+    },
+    {
+      "date": "2027-05-22",
+      "game": "ll",
+      "gameName": "ラブライブ！",
+      "product": "ブースターパック BRAND-NEW LIGHT",
+      "note": "日本語版",
+      "source": "https://llofficial-cardgame.com/products/bp10_bn/"
+    },
+    {
+      "date": "2027-05-28",
+      "game": "wsr",
+      "gameName": "ヴァイスシュヴァルツロゼ",
+      "product": "ブースターパック「AKABEi SOFT2」",
+      "note": "日本語版",
+      "source": "https://ws-rose.com/news/post-48"
+    },
+    {
+      "date": "2027-06-26",
+      "game": "naruto",
+      "gameName": "NARUTOカードゲーム",
+      "product": "ブースターパック 参上！うずまきナルト！【NT-01】",
+      "note": "日本語版",
+      "source": "https://www.naruto-cardgame.com/jp/products/boosters/nt01.php"
+    },
+    {
+      "date": "2027-06-26",
+      "game": "naruto",
+      "gameName": "NARUTOカードゲーム",
+      "product": "スタートデッキ うずまきナルト【ST-01】",
+      "note": "日本語版",
+      "source": "https://www.naruto-cardgame.com/jp/products/decks/st01.php"
+    },
+    {
+      "date": "2027-06-26",
+      "game": "naruto",
+      "gameName": "NARUTOカードゲーム",
+      "product": "スタートデッキ うちはサスケ【ST-02】",
+      "note": "日本語版",
+      "source": "https://www.naruto-cardgame.com/jp/products/decks/st02.php"
+    },
+    {
+      "date": "2027-06-26",
+      "game": "naruto",
+      "gameName": "NARUTOカードゲーム",
+      "product": "スタートデッキ 我愛羅【ST-03】",
+      "note": "日本語版",
+      "source": "https://www.naruto-cardgame.com/jp/products/decks/st03.php"
+    }
+  ]
+}
