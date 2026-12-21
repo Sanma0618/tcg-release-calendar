@@ -271,7 +271,7 @@
       var hidden = !included && c.activeHidden.indexOf(g.id) >= 0;
       var dimmed = anyIncluded && !included;
       var color = c.colors[g.id] || "#888";
-      var label = included ? "選中" : hidden ? "隱藏" : "中立";
+      var label = included ? "選中" : hidden ? "隱藏" : "通常";
       var b = el("button", "pill game" + (included ? " included" : "") + (hidden ? " hidden-state" : "") + (!hidden && dimmed ? " dim" : ""));
       b.type = "button";
       b.setAttribute("aria-pressed", included ? "true" : hidden ? "mixed" : "false");
@@ -294,9 +294,9 @@
       b.addEventListener("click", function () {
         var sel = state.selectedGames.filter(function (x) { return x !== g.id && c.pubIds[x]; });
         var hid = state.hiddenGames.filter(function (x) { return x !== g.id && c.pubIds[x]; });
-        if (!included && !hidden) sel.push(g.id);       // 中立 → 選中
+        if (!included && !hidden) sel.push(g.id);       // 通常 → 選中
         else if (included) hid.push(g.id);              // 選中 → 隱藏
-        state.selectedGames = sel;                      // 隱藏 → 中立
+        state.selectedGames = sel;                      // 隱藏 → 通常
         state.hiddenGames = hid;
         saveFilters();
         render();
@@ -477,8 +477,19 @@
   }
   function closeSheet() { state.selectedDate = null; render(); }
 
+  function renderFilterSummary(c) {
+    var parts = [];
+    if (c.activePublishers.length > 0) parts.push("發行商 " + c.activePublishers.length);
+    if (c.activeGames.length > 0) parts.push("已選 " + c.activeGames.length);
+    if (c.activeHidden.length > 0) parts.push("隱藏 " + c.activeHidden.length);
+    var badge = $("filterSummary");
+    badge.textContent = parts.length ? parts.join("・") : "全部顯示";
+    badge.classList.toggle("active", parts.length > 0);
+  }
+
   function render() {
     var c = compute();
+    renderFilterSummary(c);
     state.month = c.month;
     renderHeader(c);
     renderMonthSwitcher(c);
@@ -518,6 +529,14 @@
   $("sheetClose").addEventListener("click", closeSheet);
   $("sheetBackdrop").addEventListener("click", function (e) { if (e.target === this) closeSheet(); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && state.selectedDate) closeSheet(); });
+
+  // ---------- collapsible filter panel (collapsed by default) ----------
+  $("filterToggle").addEventListener("click", function () {
+    var open = this.getAttribute("aria-expanded") === "true";
+    this.setAttribute("aria-expanded", String(!open));
+    $("filterPanel").classList.toggle("open", !open);
+    $("filterBody").inert = open;
+  });
 
   // ---------- data ----------
   function fetchJson(url) {

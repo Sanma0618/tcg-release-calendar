@@ -53,14 +53,25 @@
           <input id="keyword" type="search" placeholder="搜尋商品名稱或遊戲" autocomplete="off">
         </label>
 
-        <div class="filter-label" id="pubLabel">發行商</div>
-        <div class="pills" id="publisherPills" role="group" aria-label="發行商篩選"></div>
+        <div class="filter-panel" id="filterPanel">
+          <button class="filter-toggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filterBody">
+            <span class="filter-toggle-title">廠商／遊戲篩選</span>
+            <span class="filter-summary" id="filterSummary">全部顯示</span>
+            <span class="filter-caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="filter-body" id="filterBody" inert>
+            <div class="filter-body-inner">
+              <div class="filter-label" id="pubLabel">發行商</div>
+              <div class="pills" id="publisherPills" role="group" aria-label="發行商篩選"></div>
 
-        <div class="filter-label-row">
-          <span class="filter-label">遊戲</span>
-          <span class="hint">點選切換：中立 → 選中 ✓ → 隱藏 ✕</span>
+              <div class="filter-label-row">
+                <span class="filter-label">遊戲</span>
+                <span class="hint">點選切換：通常 → 選中 ✓ → 隱藏 ✕</span>
+              </div>
+              <div class="pills" id="gamePills" role="group" aria-label="遊戲篩選"></div>
+            </div>
+          </div>
         </div>
-        <div class="pills" id="gamePills" role="group" aria-label="遊戲篩選"></div>
 
         <p class="hint block">點選有發售商品的日期，會彈出當日完整商品清單。</p>
         <div id="calendar" class="calendar"></div>
