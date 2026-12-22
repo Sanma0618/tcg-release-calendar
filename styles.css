@@ -483,7 +483,7 @@ body.sheet-open { overflow: hidden; }
 .sub-row.featured .sub-name { font-weight: 600; }
 .sub-tag { font-size: 11px; line-height: 16px; padding: 0 6px; border-radius: 999px; background: var(--fill-2); color: var(--text-2); white-space: nowrap; }
 .sub-count { color: var(--text-3); font-size: 12px; line-height: 16px; }
-.sub-actions { display: flex; gap: 6px; flex-shrink: 0; }
+.sub-actions { display: flex; gap: 6px; flex-shrink: 0; margin-left: auto; justify-content: flex-end; }
 .sub-actions .btn { padding: 6px 10px; font-size: 13px; min-height: 34px; }
 .sub-google { border-color: var(--border-focus); }
 .sub-btn { border-color: #ef4444; }
