@@ -396,7 +396,7 @@
         a.rel = "noopener";
         sd.appendChild(a);
         var cw = el("div", "cal-cell");
-        cw.appendChild(addCalendarButton(r, c));
+        cw.appendChild(calendarActions(r, c));
         sd.appendChild(cw);
         tr.appendChild(sd);
         tb.appendChild(tr);
@@ -561,6 +561,39 @@
     return b;
   }
 
+  function googleEventUrl(r, c) {
+    var g = c.gameById[r.game];
+    var name = (g && g.name) || r.gameName || r.game;
+    var publisher = (g && g.publisher) || (srcById(r.game) || {}).publisher || "";
+    var details = ["遊戲：" + name];
+    if (publisher) details.push("發行商：" + publisher);
+    if (r.note) details.push("版本：" + r.note);
+    if (/^https?:\/\//i.test(r.source || "")) details.push("官方頁面：" + r.source);
+    details.push("來源：TCG 發售月曆 " + SITE_BASE);
+    return "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+      "&text=" + encodeURIComponent("[" + cellTag(r.game, g, r.gameName) + "] " + r.product) +
+      "&dates=" + r.date.replace(/-/g, "") + "/" + icsNextDay(r.date) +
+      "&details=" + encodeURIComponent(details.join("\n"));
+  }
+  function googleAddLink(r, c) {
+    var a = el("a", "cal-add cal-google", "+ Google");
+    a.href = googleEventUrl(r, c);
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.title = "在 Google 日曆新增這個發售日（全日事件）";
+    a.setAttribute("aria-label", "加入 Google 日曆：" + r.date + " " + r.product);
+    a.addEventListener("click", function (e) { e.stopPropagation(); });
+    return a;
+  }
+  function calendarActions(r, c) {
+    var box = el("div", "cal-actions");
+    var b = addCalendarButton(r, c);
+    b.title = "下載單筆 .ics，加入 Apple 或其他行事曆";
+    box.appendChild(b);
+    box.appendChild(googleAddLink(r, c));
+    return box;
+  }
+
   function copyText(text, btn, label) {
     var done = function () {
       btn.textContent = "已複製";
@@ -591,14 +624,24 @@
     info.appendChild(el("div", "sub-count", opts.count + " 筆發售"));
     row.appendChild(info);
     var acts = el("div", "sub-actions");
-    var sub = el("a", "btn sub-btn" + (opts.featured ? " primary" : ""), "訂閱");
-    sub.href = "webcal://" + SITE_BASE.replace(/^https?:\/\//, "") + "ics/" + opts.file;
-    sub.setAttribute("aria-label", "訂閱 " + opts.name);
+    var webcal = "webcal://" + SITE_BASE.replace(/^https?:\/\//, "") + "ics/" + opts.file;
+    var sub = el("a", "btn sub-btn", "Apple 日曆");
+    sub.href = webcal;
+    sub.title = "在 iPhone／Mac 內建行事曆訂閱並自動同步";
+    sub.setAttribute("aria-label", "用 Apple 日曆訂閱 " + opts.name);
     acts.appendChild(sub);
+    var g = el("a", "btn sub-google" + (opts.featured ? " primary" : ""), "Google 日曆");
+    g.href = "https://calendar.google.com/calendar/r?cid=" + encodeURIComponent(webcal);
+    g.target = "_blank";
+    g.rel = "noopener noreferrer";
+    g.title = "開啟 Google 日曆並確認新增這個訂閱";
+    g.setAttribute("aria-label", "用 Google 日曆訂閱 " + opts.name);
+    acts.appendChild(g);
     var https = SITE_BASE + "ics/" + opts.file;
-    var label = opts.featured ? "複製網址" : "複製";
+    var label = "複製";
     var cp = el("button", "btn sub-copy", label);
     cp.type = "button";
+    cp.title = "複製訂閱網址（https）";
     cp.setAttribute("aria-label", "複製 " + opts.name + " 的訂閱網址");
     cp.addEventListener("click", function () { copyText(https, this, label); });
     acts.appendChild(cp);
@@ -624,7 +667,7 @@
     var scroll = body.scrollTop;
     var wasHidden = back.hidden;
     body.innerHTML = "";
-    body.appendChild(el("p", "sub-hint", "iPhone 點「訂閱」會直接開啟內建行事曆並自動同步；Google 日曆可點「複製網址」後在電腦版「以網址新增」。"));
+    body.appendChild(el("p", "sub-hint", "點「Apple 日曆」會開啟 iPhone／Mac 內建行事曆自動同步；點「Google 日曆」會直接開啟 Google 日曆並跳出新增確認。"));
     body.appendChild(subRow({ featured: true, name: "全部遊戲（" + c.games.length + " 款）", count: c.releases.length, file: "all.ics" }));
 
     var exp = el("div", "sub-export");
@@ -708,7 +751,7 @@
       note.appendChild(a);
       it.appendChild(note);
       var act = el("div", "sheet-actions");
-      act.appendChild(addCalendarButton(r, c));
+      act.appendChild(calendarActions(r, c));
       it.appendChild(act);
       body.appendChild(it);
     });

@@ -472,7 +472,7 @@ body.sheet-open { overflow: hidden; }
 .sub-body { max-height: min(72vh, 640px); gap: 10px; }
 .sub-hint { margin: 0; color: var(--text-2); font-size: 13px; line-height: 1.5; }
 .sub-row {
-  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
   padding: 7px 10px; border: 1px solid var(--border-weak); border-radius: var(--radius-md);
   background: var(--bg);
 }
@@ -485,6 +485,7 @@ body.sheet-open { overflow: hidden; }
 .sub-count { color: var(--text-3); font-size: 12px; line-height: 16px; }
 .sub-actions { display: flex; gap: 6px; flex-shrink: 0; }
 .sub-actions .btn { padding: 6px 10px; font-size: 13px; min-height: 34px; }
+.sub-google { border-color: var(--border-focus); }
 .sub-btn.primary { background: var(--border-focus); border-color: var(--border-focus); color: #fff; font-weight: 600; }
 .sub-copy.copied { color: var(--text); border-color: var(--border-focus); }
 .sub-export { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
@@ -493,6 +494,9 @@ body.sheet-open { overflow: hidden; }
 .sub-group { display: flex; flex-direction: column; gap: 6px; }
 .sub-pub { font-size: 13px; font-weight: 600; color: var(--text-2); margin-top: 4px; }
 .sheet-actions { display: flex; justify-content: flex-end; margin-top: 4px; }
+.cal-actions { display: inline-flex; gap: 6px; align-items: center; flex-wrap: nowrap; justify-content: flex-end; }
+a.cal-add { text-decoration: none; }
+.cal-google { border-color: var(--border-focus); }
 .cal-add {
   display: inline-flex; align-items: center; justify-content: center;
   padding: 4px 9px; min-height: 30px; border-radius: var(--radius-md);
@@ -502,6 +506,13 @@ body.sheet-open { overflow: hidden; }
 .cal-add:hover { background: var(--fill-2); }
 .cal-add:focus-visible { outline: 2px solid var(--border-focus); outline-offset: 1px; }
 .cal-cell { margin-top: 5px; white-space: nowrap; }
+td:has(.cal-cell) { white-space: nowrap; }
+@media (max-width: 520px) {
+  .sub-row { align-items: stretch; }
+  .sub-info { flex: 1 1 100%; }
+  .sub-actions { width: 100%; }
+  .sub-actions .btn { flex: 1 1 0; min-width: 0; padding: 6px 6px; }
+}
 @media (max-width: 640px) {
   .subscribe-btn { padding: 9px 10px; font-size: 13px; }
   .sub-actions .btn { padding: 6px 9px; }
