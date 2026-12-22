@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sanma0618//TCG Release Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TCG 發售月曆 - UNION ARENA
+X-WR-CALDESC:TCG 卡牌商品發售日（https://sanma0618.github.io/tcg-re
+ lease-calendar/）
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:unionarena-20261211-84748ac0@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[UA] NEW CARD SELECTION 僕のヒーローアカデミア
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/other/new_card
+ _selection/mha.php\n來源：TCG 發售月曆 https://sanma0618.github.io/
+ tcg-release-calendar/
+URL:https://www.unionarena-tcg.com/jp/products/other/new_card_selection/mha
+ .php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20261211-9a07b982@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[UA] スタートデッキ ウマ娘 プリティーダービー
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/decks/upd-1.ph
+ p\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calen
+ dar/
+URL:https://www.unionarena-tcg.com/jp/products/decks/upd-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20261211-1722ea05@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[UA] ブースターパック ウマ娘 プリティーダービー
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/boosters/upd-1
+ .php\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://www.unionarena-tcg.com/jp/products/boosters/upd-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20270115-94f90e02@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[UA] ブースターパック いちご100%
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/boosters/icg-1
+ .php\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://www.unionarena-tcg.com/jp/products/boosters/icg-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20270129-daab7442@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:[UA] ブースターパック 魔法科高校の劣等生
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/boosters/mkr-1
+ .php\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://www.unionarena-tcg.com/jp/products/boosters/mkr-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20270212-ea15f632@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[UA] スタートデッキ 『ジョジョの奇妙な冒険』シ
+ リーズ
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/decks/jba-1.ph
+ p\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calen
+ dar/
+URL:https://www.unionarena-tcg.com/jp/products/decks/jba-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20270212-8ab8e829@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[UA] ブースターパック 『ジョジョの奇妙な冒険』
+ シリーズ
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/boosters/jba-1
+ .php\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://www.unionarena-tcg.com/jp/products/boosters/jba-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20270226-55097b2c@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:[UA] ブースターパック 君のことが大大大大大好き
+ な100人の彼女 Vol.2
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/boosters/ex_rl
+ y.php\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-c
+ alendar/
+URL:https://www.unionarena-tcg.com/jp/products/boosters/ex_rly.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20270312-277a0838@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:[UA] ブースターパック 涼宮ハルヒの憂鬱
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/boosters/shs-1
+ .php\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://www.unionarena-tcg.com/jp/products/boosters/shs-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20270423-98ebd3a9@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:[UA] ブースターパック 「青春ブタ野郎」シリーズ
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/boosters/sbs-1
+ .php\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://www.unionarena-tcg.com/jp/products/boosters/sbs-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

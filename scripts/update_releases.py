@@ -782,7 +782,19 @@ def main():
     if changed_releases_wo_stamp:
         dump_json(RELEASES_PATH, releases)
     print("sources.json 變更：" + ("是" if changed_sources else "否") + "；releases.json 變更：" + ("是" if changed_releases_wo_stamp else "否"))
+    regenerate_ics()
     return 0
+
+
+def regenerate_ics():
+    """重新產生行事曆訂閱檔 ics/*.ics（內容沒變時不會改寫檔案）。"""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import generate_ics
+        n, total, changed, removed = generate_ics.generate()
+        print("ics 訂閱檔：共 %d 個，%d 筆事件；更新 %d 個，移除 %d 個" % (n, total, len(changed), len(removed)))
+    except Exception as e:  # 訂閱檔產生失敗不影響資料更新
+        print("ics 訂閱檔產生失敗：%r" % (e,))
 
 
 if __name__ == "__main__":

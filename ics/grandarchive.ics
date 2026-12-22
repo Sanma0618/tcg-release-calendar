@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sanma0618//TCG Release Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TCG 發售月曆 - Grand Archive
+X-WR-CALDESC:TCG 卡牌商品發售日（https://sanma0618.github.io/tcg-re
+ lease-calendar/）
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:grandarchive-20261211-ae53c024@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[GA] .asphodel/cantabile (Expansion Set)
+DESCRIPTION:遊戲：Grand Archive\n發行商：Weebs of the Shore\n版本
+ ：英語版\n官方頁面：https://www.gatcg.com/article/asphodel-cantab
+ ile-product-information\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.gatcg.com/article/asphodel-cantabile-product-information
+CATEGORIES:Grand Archive,Weebs of the Shore
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

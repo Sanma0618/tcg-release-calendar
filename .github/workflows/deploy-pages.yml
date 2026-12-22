@@ -34,6 +34,7 @@ jobs:
           mkdir -p _site
           cp index.html styles.css app.js sw.js manifest.webmanifest _site/
           cp -r icons data _site/
+          if [ -d ics ]; then cp -r ics _site/; fi
           touch _site/.nojekyll
 
       - name: Upload artifact

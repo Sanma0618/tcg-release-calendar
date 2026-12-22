@@ -1,0 +1,200 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sanma0618//TCG Release Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TCG 發售月曆 - ヴァイスシュヴァルツ
+X-WR-CALDESC:TCG 卡牌商品發售日（https://sanma0618.github.io/tcg-re
+ lease-calendar/）
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ws-20261211-0dc90901@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[WS] トライアルデッキ「魔法少女ノ魔女裁判」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/mjs_td_
+ ws/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cal
+ endar/
+URL:https://ws-tcg.com/products/mjs_td_ws/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20261218-e193983e@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[WS] プレミアムブースター「超かぐや姫！」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/cpk_pb/
+ \n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calend
+ ar/
+URL:https://ws-tcg.com/products/cpk_pb/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20261225-4992700e@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[WS] ブースターパック「アズールレーン Vol.3」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/azl_vol
+ 3_bp/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-c
+ alendar/
+URL:https://ws-tcg.com/products/azl_vol3_bp/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270115-b6743fcd@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[WS] トライアルデッキ「AEW：Forbidden Door」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/tdfdaew
+ /\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calen
+ dar/
+URL:https://ws-tcg.com/products/tdfdaew/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270115-393dd64a@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[WS] トライアルデッキ「新日本プロレス：Forbidden D
+ oor」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/tdfdnjp
+ w/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cale
+ ndar/
+URL:https://ws-tcg.com/products/tdfdnjpw/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270115-a0d38cc6@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[WS] ブースターパック「新日本プロレス×AEW：Forbid
+ den Door」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/bpfd/\n
+ 來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calendar
+ /
+URL:https://ws-tcg.com/products/bpfd/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270122-10f26a86@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[WS] プレミアムブースター「お兄ちゃんはおしま
+ い！」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/ono_pb/
+ \n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calend
+ ar/
+URL:https://ws-tcg.com/products/ono_pb/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270129-09cef377@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:[WS] ブースターパック「魔法少女リリカルなのは E
+ XCEEDS Gun Blaze Vengeance」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/ngb_bp/
+ \n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calend
+ ar/
+URL:https://ws-tcg.com/products/ngb_bp/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270212-1331210f@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[WS] ブースターパック「魔法少女ノ魔女裁判」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/mjs_bp_
+ ws/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cal
+ endar/
+URL:https://ws-tcg.com/products/mjs_bp_ws/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270226-cb43b84e@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:[WS] ブースターパック「MyGO!!!!! × Ave Mujica Vol.2」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/bd_mmvo
+ l2_bp/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-
+ calendar/
+URL:https://ws-tcg.com/products/bd_mmvol2_bp/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270326-f1a1d218@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[WS] トライアルデッキ「楽園追放 心のレゾナンス
+ 」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/ret_wst
+ d/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cale
+ ndar/
+URL:https://ws-tcg.com/products/ret_wstd/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270326-8a8a9519@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[WS] ブースターパック「楽園追放」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/ret_wsb
+ p/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cale
+ ndar/
+URL:https://ws-tcg.com/products/ret_wsbp/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270430-980d94ae@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[WS] トライアルデッキ＆ブースターパック「プリ
+ ンセスコネクト！Re:Dive」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/prd_bp3
+ /\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calen
+ dar/
+URL:https://ws-tcg.com/products/prd_bp3/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

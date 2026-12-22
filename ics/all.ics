@@ -1,0 +1,1336 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sanma0618//TCG Release Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TCG 發售月曆（全部）
+X-WR-CALDESC:TCG 卡牌商品發售日（https://sanma0618.github.io/tcg-re
+ lease-calendar/）
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:digimon-20261205-12ea0cea@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:[DCG] スターターデッキ DIGIMON ALYSION ユキナモン【ST
+ -26】
+DESCRIPTION:遊戲：デジモンカードゲーム\n發行商：BANDAI\n
+ 版本：日本語版\n官方頁面：https://digimoncard.com/products/dec
+ k/st25-26/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-rele
+ ase-calendar/
+URL:https://digimoncard.com/products/deck/st25-26/
+CATEGORIES:デジモンカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digimon-20261205-db7671b8@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:[DCG] スターターデッキ DIGIMON ALYSION ルビウスドラ
+ モン【ST-25】
+DESCRIPTION:遊戲：デジモンカードゲーム\n發行商：BANDAI\n
+ 版本：日本語版\n官方頁面：https://digimoncard.com/products/dec
+ k/st25-26/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-rele
+ ase-calendar/
+URL:https://digimoncard.com/products/deck/st25-26/
+CATEGORIES:デジモンカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digimon-20261205-9643a6a1@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:[DCG] ブースターパック IGNITION OF X【BT-27】
+DESCRIPTION:遊戲：デジモンカードゲーム\n發行商：BANDAI\n
+ 版本：日本語版\n官方頁面：https://digimoncard.com/products/pac
+ k/ver27/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-releas
+ e-calendar/
+URL:https://digimoncard.com/products/pack/ver27/
+CATEGORIES:デジモンカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:god-20261211-79e0209b@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[ゴジラ] ブースターパック『君臨するゼロ』
+DESCRIPTION:遊戲：ゴジラ\n發行商：Bushiroad\n版本：日本語
+ 版\n官方頁面：https://godzilla-cardgame.com/products/bp05/\n來源
+ ：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calendar/
+URL:https://godzilla-cardgame.com/products/bp05/
+CATEGORIES:ゴジラ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grandarchive-20261211-ae53c024@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[GA] .asphodel/cantabile (Expansion Set)
+DESCRIPTION:遊戲：Grand Archive\n發行商：Weebs of the Shore\n版本
+ ：英語版\n官方頁面：https://www.gatcg.com/article/asphodel-cantab
+ ile-product-information\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.gatcg.com/article/asphodel-cantabile-product-information
+CATEGORIES:Grand Archive,Weebs of the Shore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20261211-84748ac0@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[UA] NEW CARD SELECTION 僕のヒーローアカデミア
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/other/new_card
+ _selection/mha.php\n來源：TCG 發售月曆 https://sanma0618.github.io/
+ tcg-release-calendar/
+URL:https://www.unionarena-tcg.com/jp/products/other/new_card_selection/mha
+ .php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20261211-9a07b982@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[UA] スタートデッキ ウマ娘 プリティーダービー
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/decks/upd-1.ph
+ p\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calen
+ dar/
+URL:https://www.unionarena-tcg.com/jp/products/decks/upd-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20261211-1722ea05@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[UA] ブースターパック ウマ娘 プリティーダービー
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/boosters/upd-1
+ .php\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://www.unionarena-tcg.com/jp/products/boosters/upd-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20261211-0dc90901@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[WS] トライアルデッキ「魔法少女ノ魔女裁判」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/mjs_td_
+ ws/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cal
+ endar/
+URL:https://ws-tcg.com/products/mjs_td_ws/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbsfw-20261212-3887f2f2@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:[DBFW] スタートデッキ サイヤ人の王子[FS14]
+DESCRIPTION:遊戲：ドラゴンボールスーパーカードゲーム 
+ フュージョンワールド\n發行商：BANDAI\n版本：日本語版\
+ n官方頁面：https://www.dbs-cardgame.com/fw/jp/products/01_479.html\n
+ 來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calendar
+ /
+URL:https://www.dbs-cardgame.com/fw/jp/products/01_479.html
+CATEGORIES:ドラゴンボールスーパーカードゲーム フュージ
+ ョンワールド,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbsfw-20261212-4b850c3f@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:[DBFW] スタートデッキ 地球育ちのサイヤ人[FS13]
+DESCRIPTION:遊戲：ドラゴンボールスーパーカードゲーム 
+ フュージョンワールド\n發行商：BANDAI\n版本：日本語版\
+ n官方頁面：https://www.dbs-cardgame.com/fw/jp/products/01_478.html\n
+ 來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calendar
+ /
+URL:https://www.dbs-cardgame.com/fw/jp/products/01_478.html
+CATEGORIES:ドラゴンボールスーパーカードゲーム フュージ
+ ョンワールド,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbsfw-20261212-8fdf5162@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:[DBFW] ブースターパック REACH THE GOD [FB12]
+DESCRIPTION:遊戲：ドラゴンボールスーパーカードゲーム 
+ フュージョンワールド\n發行商：BANDAI\n版本：日本語版\
+ n官方頁面：https://www.dbs-cardgame.com/fw/jp/products/01_477.html\n
+ 來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calendar
+ /
+URL:https://www.dbs-cardgame.com/fw/jp/products/01_477.html
+CATEGORIES:ドラゴンボールスーパーカードゲーム フュージ
+ ョンワールド,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holo-20261218-2be62f73@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[Holo] ブースターパック「グローリー・エコー」
+DESCRIPTION:遊戲：hololive\n發行商：Bushiroad\n版本：日本語版
+ \n官方頁面：https://hololive-official-cardgame.com/products/post/glor
+ y-echo/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release
+ -calendar/
+URL:https://hololive-official-cardgame.com/products/post/glory-echo/
+CATEGORIES:hololive,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-20261218-ed38e5aa@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[PW] トライアルデッキ「果てなき飛翔 レッド・グ
+ リーン」「果てなき飛翔 ブルー・パープル」
+DESCRIPTION:遊戲：パルワールド\n發行商：Bushiroad\n版本：
+ 日本語版\n官方頁面：https://palworld-official-cardgame.com/produc
+ ts/td03\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release
+ -calendar/
+URL:https://palworld-official-cardgame.com/products/td03
+CATEGORIES:パルワールド,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-20261218-9e2157c5@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[VG] スペシャルシリーズ「トリプルドライブブー
+ スター Dクライマックス」
+DESCRIPTION:遊戲：ヴァンガード\n發行商：Bushiroad\n版本：
+ 日本語版\n官方頁面：https://cf-vanguard.com/products/booster/dz-s
+ s23/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://cf-vanguard.com/products/booster/dz-ss23/
+CATEGORIES:ヴァンガード,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20261218-e193983e@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[WS] プレミアムブースター「超かぐや姫！」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/cpk_pb/
+ \n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calend
+ ar/
+URL:https://ws-tcg.com/products/cpk_pb/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsr-20261218-969609ee@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[WSR] ブースターパック「ぱれっと」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツロゼ\n發行商：Bush
+ iroad\n版本：日本語版\n官方頁面：https://ws-rose.com/products/
+ plt\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cal
+ endar/
+URL:https://ws-rose.com/products/plt
+CATEGORIES:ヴァイスシュヴァルツロゼ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:battlespirits-20261219-f0e71db9@tcg-release-calendar.sanma0618.github.i
+ o
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[BS] [26RSD11]アニメスターター 蒼風の剣豪
+DESCRIPTION:遊戲：バトルスピリッツ\n發行商：BANDAI\n版本
+ ：日本語版\n官方頁面：https://www.battlespirits.com/product/star
+ ter/starter-26rsd11.php\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.battlespirits.com/product/starter/starter-26rsd11.php
+CATEGORIES:バトルスピリッツ,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dm-20261219-647c18ae@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[DM] 拡張パック DM26-RP4 逆札篇 第4弾 邪神vs邪神Ⅲ 
+ ～ピース・オブ・ジ・アビス～
+DESCRIPTION:遊戲：デュエル・マスターズ\n發行商：Takara Tom
+ y\n版本：日本語版\n官方頁面：https://dm.takaratomy.co.jp/produ
+ ct/dm26rp4/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-rel
+ ease-calendar/
+URL:https://dm.takaratomy.co.jp/product/dm26rp4/
+CATEGORIES:デュエル・マスターズ,Takara Tomy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll-20261219-517208d9@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[LL] プレミアムブースター「ラブライブ！サンシ
+ ャイン!! DUO」
+DESCRIPTION:遊戲：ラブライブ！\n發行商：Bushiroad\n版本：
+ 日本語版\n官方頁面：https://llofficial-cardgame.com/products/pbls
+ _duo/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-c
+ alendar/
+URL:https://llofficial-cardgame.com/products/pbls_duo/
+CATEGORIES:ラブライブ！,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:onepiece-20261219-590531fb@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[OPCG] スタートデッキ バロックワークス【ST-38】
+DESCRIPTION:遊戲：ONE PIECEカードゲーム\n發行商：BANDAI\n版
+ 本：日本語版\n官方頁面：https://www.onepiece-cardgame.com/produ
+ cts/st38.html\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-r
+ elease-calendar/
+URL:https://www.onepiece-cardgame.com/products/st38.html
+CATEGORIES:ONE PIECEカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:onepiece-20261219-70857593@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[OPCG] スタートデッキ 砂漠の王女と海賊たち【ST-37
+ 】
+DESCRIPTION:遊戲：ONE PIECEカードゲーム\n發行商：BANDAI\n版
+ 本：日本語版\n官方頁面：https://www.onepiece-cardgame.com/produ
+ cts/st37.html\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-r
+ elease-calendar/
+URL:https://www.onepiece-cardgame.com/products/st37.html
+CATEGORIES:ONE PIECEカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20261225-4992700e@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[WS] ブースターパック「アズールレーン Vol.3」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/azl_vol
+ 3_bp/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-c
+ alendar/
+URL:https://ws-tcg.com/products/azl_vol3_bp/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:battlespirits-20261226-af4fedfe@tcg-release-calendar.sanma0618.github.i
+ o
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[BS] [26RCB02]コラボブースター アイカツ！ 新たなる
+ 煌めき
+DESCRIPTION:遊戲：バトルスピリッツ\n發行商：BANDAI\n版本
+ ：日本語版\n官方頁面：https://www.battlespirits.com/product/boos
+ ter/booster-26rcb02.php\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.battlespirits.com/product/booster/booster-26rcb02.php
+CATEGORIES:バトルスピリッツ,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:battlespirits-20261226-0955c6eb@tcg-release-calendar.sanma0618.github.i
+ o
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[BS] [26RSD12]コラボスターター アイカツ！スタンダ
+ ードステージ！
+DESCRIPTION:遊戲：バトルスピリッツ\n發行商：BANDAI\n版本
+ ：日本語版\n官方頁面：https://www.battlespirits.com/product/star
+ ter/starter-26rsd12.php\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.battlespirits.com/product/starter/starter-26rsd12.php
+CATEGORIES:バトルスピリッツ,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nijisanji-20261226-fd4be38e@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[にじなな] スターターデッキ 月ノ美兎・葛葉・笹
+ 木咲・加賀美ハヤト
+DESCRIPTION:遊戲：にじさんじ 7 Colors Card Game\n發行商：Takara
+  Tomy\n版本：日本語版\n官方頁面：https://www.takaratomy.co.jp/
+ products/nijisanji-7colors/products/njsd01-04/\n來源：TCG 發售月曆 
+ https://sanma0618.github.io/tcg-release-calendar/
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/products/njsd01
+ -04/
+CATEGORIES:にじさんじ 7 Colors Card Game,Takara Tomy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nijisanji-20261226-35a45ba5@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[にじなな] ブースターパック COLORS IGNITION 虹の幕
+ 開け
+DESCRIPTION:遊戲：にじさんじ 7 Colors Card Game\n發行商：Takara
+  Tomy\n版本：日本語版\n官方頁面：https://www.takaratomy.co.jp/
+ products/nijisanji-7colors/products/njbp01/\n來源：TCG 發售月曆 htt
+ ps://sanma0618.github.io/tcg-release-calendar/
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/products/njbp01
+ /
+CATEGORIES:にじさんじ 7 Colors Card Game,Takara Tomy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20270115-94f90e02@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[UA] ブースターパック いちご100%
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/boosters/icg-1
+ .php\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://www.unionarena-tcg.com/jp/products/boosters/icg-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270115-b6743fcd@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[WS] トライアルデッキ「AEW：Forbidden Door」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/tdfdaew
+ /\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calen
+ dar/
+URL:https://ws-tcg.com/products/tdfdaew/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270115-393dd64a@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[WS] トライアルデッキ「新日本プロレス：Forbidden D
+ oor」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/tdfdnjp
+ w/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cale
+ ndar/
+URL:https://ws-tcg.com/products/tdfdnjpw/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270115-a0d38cc6@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[WS] ブースターパック「新日本プロレス×AEW：Forbid
+ den Door」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/bpfd/\n
+ 來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calendar
+ /
+URL:https://ws-tcg.com/products/bpfd/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbsfw-20270116-044c8142@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:[DBFW] STORY BOOSTER 02 [ST02]
+DESCRIPTION:遊戲：ドラゴンボールスーパーカードゲーム 
+ フュージョンワールド\n發行商：BANDAI\n版本：日本語版\
+ n官方頁面：https://www.dbs-cardgame.com/fw/jp/products/01_544.html\n
+ 來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calendar
+ /
+URL:https://www.dbs-cardgame.com/fw/jp/products/01_544.html
+CATEGORIES:ドラゴンボールスーパーカードゲーム フュージ
+ ョンワールド,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:horobeat-20270116-3bbbdee1@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:[HB] スタートデッキ 八十雲 青 HB-SD03
+DESCRIPTION:遊戲：ホロビートカードゲーム\n發行商：Takara 
+ Tomy\n版本：日本語版\n官方頁面：https://www.takaratomy.co.jp/p
+ roducts/horobeat-cardgame/product/hb-sd03/\n來源：TCG 發售月曆 http
+ s://sanma0618.github.io/tcg-release-calendar/
+URL:https://www.takaratomy.co.jp/products/horobeat-cardgame/product/hb-sd03
+ /
+CATEGORIES:ホロビートカードゲーム,Takara Tomy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:horobeat-20270116-dd094255@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:[HB] 拡張パック第二弾 双重合身（ダブルオーバー
+ ビート） HB-BP02
+DESCRIPTION:遊戲：ホロビートカードゲーム\n發行商：Takara 
+ Tomy\n版本：日本語版\n官方頁面：https://www.takaratomy.co.jp/p
+ roducts/horobeat-cardgame/product/hb-bp02/\n來源：TCG 發售月曆 http
+ s://sanma0618.github.io/tcg-release-calendar/
+URL:https://www.takaratomy.co.jp/products/horobeat-cardgame/product/hb-bp02
+ /
+CATEGORIES:ホロビートカードゲーム,Takara Tomy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fftcg-20270122-c2e464a9@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[FFTCG] アニバーサリーコレクションセット2027 （Ann
+ iversary Collection Set 2027）
+DESCRIPTION:遊戲：FF-TCG\n發行商：Square Enix\n版本：日本語版
+ \n官方頁面：https://www.square-enix-shop.com/jp/ff-tcg/news/fftcg_202
+ 7_schedule.html#ACS2027\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.square-enix-shop.com/jp/ff-tcg/news/fftcg_2027_schedule.htm
+ l#ACS2027
+CATEGORIES:FF-TCG,Square Enix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-20270122-145e9881@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[VG] ぶっちぎりスタートデッキ「導夢アルカ」「
+ 月導ヨル」
+DESCRIPTION:遊戲：ヴァンガード\n發行商：Bushiroad\n版本：
+ 日本語版\n官方頁面：https://cf-vanguard.com/products/trial/vl-ss0
+ 1/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cale
+ ndar/
+URL:https://cf-vanguard.com/products/trial/vl-ss01/
+CATEGORIES:ヴァンガード,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270122-10f26a86@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[WS] プレミアムブースター「お兄ちゃんはおしま
+ い！」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/ono_pb/
+ \n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calend
+ ar/
+URL:https://ws-tcg.com/products/ono_pb/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:battlespirits-20270123-5e2c4c73@tcg-release-calendar.sanma0618.github.i
+ o
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:[BS] [26RBS04]炎空の騎帝
+DESCRIPTION:遊戲：バトルスピリッツ\n發行商：BANDAI\n版本
+ ：日本語版\n官方頁面：https://www.battlespirits.com/product/boos
+ ter/booster-26rbs04.php\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.battlespirits.com/product/booster/booster-26rbs04.php
+CATEGORIES:バトルスピリッツ,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digimon-20270123-b4f55817@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:[DCG] エクストラブースター MALEVOLENT VII【EX-14】
+DESCRIPTION:遊戲：デジモンカードゲーム\n發行商：BANDAI\n
+ 版本：日本語版\n官方頁面：https://digimoncard.com/products/pac
+ k/ex-14/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-releas
+ e-calendar/
+URL:https://digimoncard.com/products/pack/ex-14/
+CATEGORIES:デジモンカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dm-20270123-86878813@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:[DM] 拡張パック DM26-EX6 感謝大爆発デュエナマイト
+ パック
+DESCRIPTION:遊戲：デュエル・マスターズ\n發行商：Takara Tom
+ y\n版本：日本語版\n官方頁面：https://dm.takaratomy.co.jp/produ
+ ct/dm26ex6/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-rel
+ ease-calendar/
+URL:https://dm.takaratomy.co.jp/product/dm26ex6/
+CATEGORIES:デュエル・マスターズ,Takara Tomy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sve-20270129-0c27450a@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:[SVE] ブースターパック「舞い踊る六華」
+DESCRIPTION:遊戲：Shadowverse EVOLVE\n發行商：Bushiroad\n版本：
+ 日本語版\n官方頁面：https://shadowverse-evolve.com/products/bp23/
+ \n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calend
+ ar/
+URL:https://shadowverse-evolve.com/products/bp23/
+CATEGORIES:Shadowverse EVOLVE,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20270129-daab7442@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:[UA] ブースターパック 魔法科高校の劣等生
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/boosters/mkr-1
+ .php\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://www.unionarena-tcg.com/jp/products/boosters/mkr-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270129-09cef377@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:[WS] ブースターパック「魔法少女リリカルなのは E
+ XCEEDS Gun Blaze Vengeance」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/ngb_bp/
+ \n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calend
+ ar/
+URL:https://ws-tcg.com/products/ngb_bp/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:conan-20270130-74787e47@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:[コナン] EXパック CT-EXP01「PREMIUM MYSTERY BEST」
+DESCRIPTION:遊戲：名探偵コナンカードゲーム\n發行商：Taka
+ ra Tomy\n版本：日本語版\n官方頁面：https://www.takaratomy.co.j
+ p/products/conan-cardgame/product/ct-exp01\n來源：TCG 發售月曆 http
+ s://sanma0618.github.io/tcg-release-calendar/
+URL:https://www.takaratomy.co.jp/products/conan-cardgame/product/ct-exp01
+CATEGORIES:名探偵コナンカードゲーム,Takara Tomy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gundam-20270130-ecc2a695@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:[GCG] ブースターパック Blazing Fist [GD07]
+DESCRIPTION:遊戲：ガンダムカードゲーム\n發行商：BANDAI\n
+ 版本：日本語版\n官方頁面：https://www.gundam-gcg.com/jp/produc
+ ts/gd07.html\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-re
+ lease-calendar/
+URL:https://www.gundam-gcg.com/jp/products/gd07.html
+CATEGORIES:ガンダムカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:onepiece-20270130-bc5077cc@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:[OPCG] エクストラブースター EAST BLUE【EB-06】
+DESCRIPTION:遊戲：ONE PIECEカードゲーム\n發行商：BANDAI\n版
+ 本：日本語版\n官方頁面：https://www.onepiece-cardgame.com/produ
+ cts/eb06.html\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-r
+ elease-calendar/
+URL:https://www.onepiece-cardgame.com/products/eb06.html
+CATEGORIES:ONE PIECEカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-20270130-cfde8422@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:[PW] ブースターパック第3弾「果てなき飛翔」
+DESCRIPTION:遊戲：パルワールド\n發行商：Bushiroad\n版本：
+ 日本語版（原定 1/29，官方延期至 1/30）\n官方頁面：https
+ ://palworld-official-cardgame.com/products/bp03\n來源：TCG 發售月曆
+  https://sanma0618.github.io/tcg-release-calendar/
+URL:https://palworld-official-cardgame.com/products/bp03
+CATEGORIES:パルワールド,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-20270205-7f2f907b@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:[VG] ブースターパック「魔導降臨」
+DESCRIPTION:遊戲：ヴァンガード\n發行商：Bushiroad\n版本：
+ 日本語版\n官方頁面：https://cf-vanguard.com/products/booster/vl-b
+ t01/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://cf-vanguard.com/products/booster/vl-bt01/
+CATEGORIES:ヴァンガード,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsr-20270205-50e59107@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:[WSR] ブースターパック「ネコぱら セカイコネクト
+ /ラブプロジェクト」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツロゼ\n發行商：Bush
+ iroad\n版本：日本語版\n官方頁面：https://ws-rose.com/products/
+ nkp\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cal
+ endar/
+URL:https://ws-rose.com/products/nkp
+CATEGORIES:ヴァイスシュヴァルツロゼ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbsfw-20270212-41e5b1d4@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[DBFW] 【公認店限定】正しい心を持ったサイヤ人セ
+ ット
+DESCRIPTION:遊戲：ドラゴンボールスーパーカードゲーム 
+ フュージョンワールド\n發行商：BANDAI\n版本：日本語版\
+ n官方頁面：https://www.dbs-cardgame.com/fw/jp/products/01_568.html\n
+ 來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calendar
+ /
+URL:https://www.dbs-cardgame.com/fw/jp/products/01_568.html
+CATEGORIES:ドラゴンボールスーパーカードゲーム フュージ
+ ョンワールド,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holo-20270212-586621c3@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[Holo] ハイパフォーマンスデッキ 推し 響咲リオナ
+ ／推し 桃鈴ねね
+DESCRIPTION:遊戲：hololive\n發行商：Bushiroad\n版本：日本語版
+ \n官方頁面：https://hololive-official-cardgame.com/products/post/sd_h
+ pd/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cal
+ endar/
+URL:https://hololive-official-cardgame.com/products/post/sd_hpd/
+CATEGORIES:hololive,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20270212-ea15f632@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[UA] スタートデッキ 『ジョジョの奇妙な冒険』シ
+ リーズ
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/decks/jba-1.ph
+ p\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calen
+ dar/
+URL:https://www.unionarena-tcg.com/jp/products/decks/jba-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20270212-8ab8e829@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[UA] ブースターパック 『ジョジョの奇妙な冒険』
+ シリーズ
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/boosters/jba-1
+ .php\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://www.unionarena-tcg.com/jp/products/boosters/jba-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270212-1331210f@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[WS] ブースターパック「魔法少女ノ魔女裁判」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/mjs_bp_
+ ws/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cal
+ endar/
+URL:https://ws-tcg.com/products/mjs_bp_ws/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:xrossstars-20270219-e649e1c2@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:[XS] デッキカスタムボックスvol.1
+DESCRIPTION:遊戲：Xross Stars\n發行商：Game & Co.\n版本：日本
+ 語版\n官方頁面：https://xross-stars.com/product/DCB01\n來源：TCG
+  發售月曆 https://sanma0618.github.io/tcg-release-calendar/
+URL:https://xross-stars.com/product/DCB01
+CATEGORIES:Xross Stars,Game & Co.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20270226-55097b2c@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:[UA] ブースターパック 君のことが大大大大大好き
+ な100人の彼女 Vol.2
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/boosters/ex_rl
+ y.php\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-c
+ alendar/
+URL:https://www.unionarena-tcg.com/jp/products/boosters/ex_rly.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270226-cb43b84e@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:[WS] ブースターパック「MyGO!!!!! × Ave Mujica Vol.2」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/bd_mmvo
+ l2_bp/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-
+ calendar/
+URL:https://ws-tcg.com/products/bd_mmvol2_bp/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:battlespirits-20270227-027793d8@tcg-release-calendar.sanma0618.github.i
+ o
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[BS] [26RCB03]コラボブースター 学園アイドルマスタ
+ ー 輝けるアイドル
+DESCRIPTION:遊戲：バトルスピリッツ\n發行商：BANDAI\n版本
+ ：日本語版\n官方頁面：https://www.battlespirits.com/product/boos
+ ter/booster-26rcb03.php\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.battlespirits.com/product/booster/booster-26rcb03.php
+CATEGORIES:バトルスピリッツ,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:battlespirits-20270227-759268e0@tcg-release-calendar.sanma0618.github.i
+ o
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[BS] [26RSD13]コラボスターター 学園アイドルマスタ
+ ー 始まりのステップ
+DESCRIPTION:遊戲：バトルスピリッツ\n發行商：BANDAI\n版本
+ ：日本語版\n官方頁面：https://www.battlespirits.com/product/star
+ ter/starter-26rsd13.php\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.battlespirits.com/product/starter/starter-26rsd13.php
+CATEGORIES:バトルスピリッツ,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gundam-20270227-bbcc4277@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[GCG] ブースターパック Cosmic Crisis [EB02]
+DESCRIPTION:遊戲：ガンダムカードゲーム\n發行商：BANDAI\n
+ 版本：日本語版\n官方頁面：https://www.gundam-gcg.com/jp/produc
+ ts/eb02.html\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-re
+ lease-calendar/
+URL:https://www.gundam-gcg.com/jp/products/eb02.html
+CATEGORIES:ガンダムカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:haikyu-20270227-9287f994@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[ハイキュー] ブースターパック HV-P05 陸VS空
+DESCRIPTION:遊戲：ハイキュー!!バボカ!!BREAK\n發行商：Takara 
+ Tomy\n版本：日本語版\n官方頁面：https://www.takaratomy.co.jp/p
+ roducts/haikyuvobacabreak/product/HV-P05.html\n來源：TCG 發售月曆 h
+ ttps://sanma0618.github.io/tcg-release-calendar/
+URL:https://www.takaratomy.co.jp/products/haikyuvobacabreak/product/HV-P05.
+ html
+CATEGORIES:ハイキュー!!バボカ!!BREAK,Takara Tomy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll-20270227-f59c9477@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[LL] Anniversaryデッキ vol.1 Heart Shooters / vol.2 Deep Flowers
+DESCRIPTION:遊戲：ラブライブ！\n發行商：Bushiroad\n版本：
+ 日本語版\n官方頁面：https://llofficial-cardgame.com/products/ad01
+ -heartshooters/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg
+ -release-calendar/
+URL:https://llofficial-cardgame.com/products/ad01-heartshooters/
+CATEGORIES:ラブライブ！,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll-20270227-5a259ad9@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[LL] ブースターパック Anniversary 2027
+DESCRIPTION:遊戲：ラブライブ！\n發行商：Bushiroad\n版本：
+ 日本語版\n官方頁面：https://llofficial-cardgame.com/products/anni
+ versary2027/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-re
+ lease-calendar/
+URL:https://llofficial-cardgame.com/products/anniversary2027/
+CATEGORIES:ラブライブ！,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:onepiece-20270227-ebfd6167@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[OPCG] ブースターパック 応答せよ、世界【OP-19】
+DESCRIPTION:遊戲：ONE PIECEカードゲーム\n發行商：BANDAI\n版
+ 本：日本語版\n官方頁面：https://www.onepiece-cardgame.com/produ
+ cts/op19.html\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-r
+ elease-calendar/
+URL:https://www.onepiece-cardgame.com/products/op19.html
+CATEGORIES:ONE PIECEカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wixoss-20270227-a14fb2c6@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[WX] 拡張パック「THANK YOU FOR SELECTOR」
+DESCRIPTION:遊戲：WIXOSS\n發行商：Takara Tomy\n版本：日本語版
+ （官方公告為最終新擴充包，之後停止推出新商品）\n官
+ 方頁面：https://www.takaratomy.co.jp/products/wixoss/product/wx26_sp/\
+ n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calenda
+ r/
+URL:https://www.takaratomy.co.jp/products/wixoss/product/wx26_sp/
+CATEGORIES:WIXOSS,Takara Tomy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsr-20270305-19f779e8@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:[WSR] ブースターパック「ゆずソフト Vol.2」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツロゼ\n發行商：Bush
+ iroad\n版本：日本語版\n官方頁面：https://ws-rose.com/products/
+ yuz2\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://ws-rose.com/products/yuz2
+CATEGORIES:ヴァイスシュヴァルツロゼ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digimon-20270306-dc0b04ce@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:[DCG] アドバンスデッキ ディアボロモン【ST-27】
+DESCRIPTION:遊戲：デジモンカードゲーム\n發行商：BANDAI\n
+ 版本：日本語版\n官方頁面：https://digimoncard.com/products/dec
+ k/st-27/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-releas
+ e-calendar/
+URL:https://digimoncard.com/products/deck/st-27/
+CATEGORIES:デジモンカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digimon-20270306-236fc4f6@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:[DCG] ブースターパック ABYSS OF X【BT-28】
+DESCRIPTION:遊戲：デジモンカードゲーム\n發行商：BANDAI\n
+ 版本：日本語版\n官方頁面：https://digimoncard.com/products/pac
+ k/ver28/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-releas
+ e-calendar/
+URL:https://digimoncard.com/products/pack/ver28/
+CATEGORIES:デジモンカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20270312-277a0838@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:[UA] ブースターパック 涼宮ハルヒの憂鬱
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/boosters/shs-1
+ .php\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://www.unionarena-tcg.com/jp/products/boosters/shs-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbsfw-20270313-d6d961c5@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:[DBFW] スタートデッキEX 超覚醒の閃光[FS15]
+DESCRIPTION:遊戲：ドラゴンボールスーパーカードゲーム 
+ フュージョンワールド\n發行商：BANDAI\n版本：日本語版\
+ n官方頁面：https://www.dbs-cardgame.com/fw/jp/products/01_576.html\n
+ 來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calendar
+ /
+URL:https://www.dbs-cardgame.com/fw/jp/products/01_576.html
+CATEGORIES:ドラゴンボールスーパーカードゲーム フュージ
+ ョンワールド,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbsfw-20270313-4de9e8e4@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:[DBFW] ブースターパック SUPER AWAKENING [FB13]
+DESCRIPTION:遊戲：ドラゴンボールスーパーカードゲーム 
+ フュージョンワールド\n發行商：BANDAI\n版本：日本語版\
+ n官方頁面：https://www.dbs-cardgame.com/fw/jp/products/01_577.html\n
+ 來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calendar
+ /
+URL:https://www.dbs-cardgame.com/fw/jp/products/01_577.html
+CATEGORIES:ドラゴンボールスーパーカードゲーム フュージ
+ ョンワールド,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fftcg-20270326-a45afcf0@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[FFTCG] ブースターパック 英雄の交響曲 （Booster Pack
+  Symphony of Heroes）
+DESCRIPTION:遊戲：FF-TCG\n發行商：Square Enix\n版本：日本語版
+ \n官方頁面：https://www.square-enix-shop.com/jp/ff-tcg/news/fftcg_202
+ 7_schedule.html#opus31\n來源：TCG 發售月曆 https://sanma0618.github
+ .io/tcg-release-calendar/
+URL:https://www.square-enix-shop.com/jp/ff-tcg/news/fftcg_2027_schedule.htm
+ l#opus31
+CATEGORIES:FF-TCG,Square Enix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270326-f1a1d218@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[WS] トライアルデッキ「楽園追放 心のレゾナンス
+ 」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/ret_wst
+ d/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cale
+ ndar/
+URL:https://ws-tcg.com/products/ret_wstd/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270326-8a8a9519@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[WS] ブースターパック「楽園追放」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/ret_wsb
+ p/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cale
+ ndar/
+URL:https://ws-tcg.com/products/ret_wsbp/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:battlespirits-20270327-e1a53db0@tcg-release-calendar.sanma0618.github.i
+ o
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:[BS] [26REB01]ドリームブースター パワーオブリザレ
+ クション
+DESCRIPTION:遊戲：バトルスピリッツ\n發行商：BANDAI\n版本
+ ：日本語版\n官方頁面：https://www.battlespirits.com/product/boos
+ ter/booster-26reb01.php\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.battlespirits.com/product/booster/booster-26reb01.php
+CATEGORIES:バトルスピリッツ,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-20270327-3e5205f7@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:[PW] アップグレードセット Vol.1
+DESCRIPTION:遊戲：パルワールド\n發行商：Bushiroad\n版本：
+ 日本語版\n官方頁面：https://palworld-official-cardgame.com/produc
+ ts/ex01\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release
+ -calendar/
+URL:https://palworld-official-cardgame.com/products/ex01
+CATEGORIES:パルワールド,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:naruto-20270410-6b5e4178@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:[ナルト] リミテッドスターターセット うずまきナ
+ ルト&うちはサスケ
+DESCRIPTION:遊戲：NARUTOカードゲーム\n發行商：BANDAI\n版本
+ ：日本語版\n官方頁面：https://www.naruto-cardgame.com/jp/product
+ s/decks/starter-set.php\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.naruto-cardgame.com/jp/products/decks/starter-set.php
+CATEGORIES:NARUTOカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:battlespirits-20270417-5ab3af3b@tcg-release-calendar.sanma0618.github.i
+ o
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:[BS] [27RBS01]焔皇の輪廻
+DESCRIPTION:遊戲：バトルスピリッツ\n發行商：BANDAI\n版本
+ ：日本語版\n官方頁面：https://www.battlespirits.com/product/boos
+ ter/booster-27rbs01.php\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.battlespirits.com/product/booster/booster-27rbs01.php
+CATEGORIES:バトルスピリッツ,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gundam-20270417-6679ed2c@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:[GCG] スタートデッキ Unicorn Awakening [ST15]
+DESCRIPTION:遊戲：ガンダムカードゲーム\n發行商：BANDAI\n
+ 版本：日本語版\n官方頁面：https://www.gundam-gcg.com/jp/produc
+ ts/st15.html\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-re
+ lease-calendar/
+URL:https://www.gundam-gcg.com/jp/products/st15.html
+CATEGORIES:ガンダムカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unionarena-20270423-98ebd3a9@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:[UA] ブースターパック 「青春ブタ野郎」シリーズ
+DESCRIPTION:遊戲：UNION ARENA\n發行商：BANDAI\n版本：日本語版
+ \n官方頁面：https://www.unionarena-tcg.com/jp/products/boosters/sbs-1
+ .php\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://www.unionarena-tcg.com/jp/products/boosters/sbs-1.php
+CATEGORIES:UNION ARENA,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gundam-20270424-49fe9aa8@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:[GCG] ブースターパック Astral Brightness [GD08]
+DESCRIPTION:遊戲：ガンダムカードゲーム\n發行商：BANDAI\n
+ 版本：日本語版\n官方頁面：https://www.gundam-gcg.com/jp/produc
+ ts/gd08.html\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-re
+ lease-calendar/
+URL:https://www.gundam-gcg.com/jp/products/gd08.html
+CATEGORIES:ガンダムカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll-20270424-24651188@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:[LL] プレミアムブースター ラブライブ！蓮ノ空女
+ 学院スクールアイドルクラブ DUO
+DESCRIPTION:遊戲：ラブライブ！\n發行商：Bushiroad\n版本：
+ 日本語版\n官方頁面：https://llofficial-cardgame.com/products/pbll
+ hs_duo/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release
+ -calendar/
+URL:https://llofficial-cardgame.com/products/pbllhs_duo/
+CATEGORIES:ラブライブ！,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:onepiece-20270424-a09fbdb0@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:[OPCG] プレミアムエクストラブースター 夢の一枚
+ 【PEB-01】
+DESCRIPTION:遊戲：ONE PIECEカードゲーム\n發行商：BANDAI\n版
+ 本：日本語版\n官方頁面：https://www.onepiece-cardgame.com/produ
+ cts/peb01.html\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-
+ release-calendar/
+URL:https://www.onepiece-cardgame.com/products/peb01.html
+CATEGORIES:ONE PIECEカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ws-20270430-980d94ae@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[WS] トライアルデッキ＆ブースターパック「プリ
+ ンセスコネクト！Re:Dive」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツ\n發行商：Bushiroad\
+ n版本：日本語版\n官方頁面：https://ws-tcg.com/products/prd_bp3
+ /\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calen
+ dar/
+URL:https://ws-tcg.com/products/prd_bp3/
+CATEGORIES:ヴァイスシュヴァルツ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll-20270522-9f0ee2a9@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:[LL] ブースターパック BRAND-NEW LIGHT
+DESCRIPTION:遊戲：ラブライブ！\n發行商：Bushiroad\n版本：
+ 日本語版\n官方頁面：https://llofficial-cardgame.com/products/bp10
+ _bn/\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-ca
+ lendar/
+URL:https://llofficial-cardgame.com/products/bp10_bn/
+CATEGORIES:ラブライブ！,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsr-20270528-54b3c3f1@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:[WSR] ブースターパック「AKABEi SOFT2」
+DESCRIPTION:遊戲：ヴァイスシュヴァルツロゼ\n發行商：Bush
+ iroad\n版本：日本語版\n官方頁面：https://ws-rose.com/news/post
+ -48\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-release-cal
+ endar/
+URL:https://ws-rose.com/news/post-48
+CATEGORIES:ヴァイスシュヴァルツロゼ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:naruto-20270626-193f5415@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:[ナルト] スタートデッキ うずまきナルト【ST-01】
+DESCRIPTION:遊戲：NARUTOカードゲーム\n發行商：BANDAI\n版本
+ ：日本語版\n官方頁面：https://www.naruto-cardgame.com/jp/product
+ s/decks/st01.php\n來源：TCG 發售月曆 https://sanma0618.github.io/tc
+ g-release-calendar/
+URL:https://www.naruto-cardgame.com/jp/products/decks/st01.php
+CATEGORIES:NARUTOカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:naruto-20270626-817b6ed7@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:[ナルト] スタートデッキ うちはサスケ【ST-02】
+DESCRIPTION:遊戲：NARUTOカードゲーム\n發行商：BANDAI\n版本
+ ：日本語版\n官方頁面：https://www.naruto-cardgame.com/jp/product
+ s/decks/st02.php\n來源：TCG 發售月曆 https://sanma0618.github.io/tc
+ g-release-calendar/
+URL:https://www.naruto-cardgame.com/jp/products/decks/st02.php
+CATEGORIES:NARUTOカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:naruto-20270626-8595233c@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:[ナルト] スタートデッキ 我愛羅【ST-03】
+DESCRIPTION:遊戲：NARUTOカードゲーム\n發行商：BANDAI\n版本
+ ：日本語版\n官方頁面：https://www.naruto-cardgame.com/jp/product
+ s/decks/st03.php\n來源：TCG 發售月曆 https://sanma0618.github.io/tc
+ g-release-calendar/
+URL:https://www.naruto-cardgame.com/jp/products/decks/st03.php
+CATEGORIES:NARUTOカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:naruto-20270626-a0e40785@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:[ナルト] ブースターパック 参上！うずまきナルト
+ ！【NT-01】
+DESCRIPTION:遊戲：NARUTOカードゲーム\n發行商：BANDAI\n版本
+ ：日本語版\n官方頁面：https://www.naruto-cardgame.com/jp/product
+ s/boosters/nt01.php\n來源：TCG 發售月曆 https://sanma0618.github.io
+ /tcg-release-calendar/
+URL:https://www.naruto-cardgame.com/jp/products/boosters/nt01.php
+CATEGORIES:NARUTOカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

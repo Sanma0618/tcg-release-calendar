@@ -35,13 +35,14 @@ jobs:
       - name: Commit changes
         id: commit
         run: |
-          if git diff --quiet -- data/releases.json data/sources.json; then
+          git add -N ics 2>/dev/null || true
+          if git diff --quiet -- data/releases.json data/sources.json ics/; then
             echo "資料沒有變更"
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/releases.json data/sources.json
+            git add data/releases.json data/sources.json ics/
             git commit -m "chore: 自動更新 TCG 發售資料 ($(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M') UTC+8)"
             git push origin HEAD:main
             echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -70,6 +71,7 @@ jobs:
           mkdir -p _site
           cp index.html styles.css app.js sw.js manifest.webmanifest _site/
           cp -r icons data _site/
+          if [ -d ics ]; then cp -r ics _site/; fi
           touch _site/.nojekyll
 
       - name: Upload artifact

@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sanma0618//TCG Release Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TCG 發售月曆 - ガンダムカードゲーム
+X-WR-CALDESC:TCG 卡牌商品發售日（https://sanma0618.github.io/tcg-re
+ lease-calendar/）
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gundam-20270130-ecc2a695@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:[GCG] ブースターパック Blazing Fist [GD07]
+DESCRIPTION:遊戲：ガンダムカードゲーム\n發行商：BANDAI\n
+ 版本：日本語版\n官方頁面：https://www.gundam-gcg.com/jp/produc
+ ts/gd07.html\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-re
+ lease-calendar/
+URL:https://www.gundam-gcg.com/jp/products/gd07.html
+CATEGORIES:ガンダムカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gundam-20270227-bbcc4277@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[GCG] ブースターパック Cosmic Crisis [EB02]
+DESCRIPTION:遊戲：ガンダムカードゲーム\n發行商：BANDAI\n
+ 版本：日本語版\n官方頁面：https://www.gundam-gcg.com/jp/produc
+ ts/eb02.html\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-re
+ lease-calendar/
+URL:https://www.gundam-gcg.com/jp/products/eb02.html
+CATEGORIES:ガンダムカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gundam-20270417-6679ed2c@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:[GCG] スタートデッキ Unicorn Awakening [ST15]
+DESCRIPTION:遊戲：ガンダムカードゲーム\n發行商：BANDAI\n
+ 版本：日本語版\n官方頁面：https://www.gundam-gcg.com/jp/produc
+ ts/st15.html\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-re
+ lease-calendar/
+URL:https://www.gundam-gcg.com/jp/products/st15.html
+CATEGORIES:ガンダムカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gundam-20270424-49fe9aa8@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:[GCG] ブースターパック Astral Brightness [GD08]
+DESCRIPTION:遊戲：ガンダムカードゲーム\n發行商：BANDAI\n
+ 版本：日本語版\n官方頁面：https://www.gundam-gcg.com/jp/produc
+ ts/gd08.html\n來源：TCG 發售月曆 https://sanma0618.github.io/tcg-re
+ lease-calendar/
+URL:https://www.gundam-gcg.com/jp/products/gd08.html
+CATEGORIES:ガンダムカードゲーム,BANDAI
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

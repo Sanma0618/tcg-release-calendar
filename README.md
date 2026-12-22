@@ -16,6 +16,8 @@
 - 「發售明細」表格：當月明細／全部即將發售，所有欄位靠左。
 - 深色／淺色模式：預設跟隨系統，右上角按鈕可手動切換。
 - 官方網站連結卡片。
+- 「📅 訂閱行事曆」（篩選列右側）：開啟訂閱面板，可訂閱全部遊戲或單一遊戲的行事曆（iPhone 點「訂閱」會以 `webcal://` 開啟內建行事曆並自動同步；Google 日曆可貼上「複製」的 https 網址「以網址新增」），也可一次下載目前篩選結果的 `.ics`。
+- 單筆「+ 行事曆」：日期彈出清單與發售明細的每筆商品都可下載單筆 `.ics`，加入手機行事曆。
 
 ## 加到手機主畫面（像 APP 一樣使用）
 
@@ -31,6 +33,7 @@
 - **自動更新**：GitHub Actions 每週一 09:00（UTC+8）執行 `scripts/update_releases.py`，到各遊戲官網尋找新公布、且有確切日期的卡牌商品並加入 `data/releases.json`，有變更才提交並重新部署網站。
 - **手動更新**：打開 [Update release data 工作流程](https://github.com/Sanma0618/tcg-release-calendar/actions/workflows/update-releases.yml) → 右側「Run workflow」→「Run workflow」。網站右上角的「手動更新資料」按鈕也會直接連到這裡（需要登入有權限的 GitHub 帳號）。
 - 在本機測試：`python3 scripts/update_releases.py --dry-run`（只顯示會新增什麼，不寫檔）。
+- 手動修改資料後可執行 `python3 scripts/generate_ics.py` 重新產生 `ics/` 訂閱檔。
 
 ### 更新腳本的原則
 
@@ -77,6 +80,8 @@
 | `index.html` / `styles.css` / `app.js` | 網頁本體 |
 | `data/releases.json` | 遊戲與發售資料 |
 | `data/sources.json` | 資料來源清單 |
+| `ics/all.ics` / `ics/<遊戲id>.ics` | 行事曆訂閱檔，由 `scripts/generate_ics.py` 產生（更新腳本結束時會自動重新產生） |
+| `scripts/generate_ics.py` | 產生行事曆訂閱檔 |
 | `manifest.webmanifest` / `sw.js` / `icons/` | PWA 設定、離線快取、APP 圖示 |
 | `scripts/update_releases.py` | 自動更新腳本（Python 標準函式庫） |
 | `.github/workflows/` | 部署與每週更新流程 |

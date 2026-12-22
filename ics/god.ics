@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sanma0618//TCG Release Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TCG 發售月曆 - ゴジラ
+X-WR-CALDESC:TCG 卡牌商品發售日（https://sanma0618.github.io/tcg-re
+ lease-calendar/）
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:god-20261211-79e0209b@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[ゴジラ] ブースターパック『君臨するゼロ』
+DESCRIPTION:遊戲：ゴジラ\n發行商：Bushiroad\n版本：日本語
+ 版\n官方頁面：https://godzilla-cardgame.com/products/bp05/\n來源
+ ：TCG 發售月曆 https://sanma0618.github.io/tcg-release-calendar/
+URL:https://godzilla-cardgame.com/products/bp05/
+CATEGORIES:ゴジラ,Bushiroad
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sanma0618//TCG Release Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TCG 發售月曆 - にじさんじ 7 Colors Card Game
+X-WR-CALDESC:TCG 卡牌商品發售日（https://sanma0618.github.io/tcg-re
+ lease-calendar/）
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nijisanji-20261226-fd4be38e@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[にじなな] スターターデッキ 月ノ美兎・葛葉・笹
+ 木咲・加賀美ハヤト
+DESCRIPTION:遊戲：にじさんじ 7 Colors Card Game\n發行商：Takara
+  Tomy\n版本：日本語版\n官方頁面：https://www.takaratomy.co.jp/
+ products/nijisanji-7colors/products/njsd01-04/\n來源：TCG 發售月曆 
+ https://sanma0618.github.io/tcg-release-calendar/
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/products/njsd01
+ -04/
+CATEGORIES:にじさんじ 7 Colors Card Game,Takara Tomy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nijisanji-20261226-35a45ba5@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261221T172100Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[にじなな] ブースターパック COLORS IGNITION 虹の幕
+ 開け
+DESCRIPTION:遊戲：にじさんじ 7 Colors Card Game\n發行商：Takara
+  Tomy\n版本：日本語版\n官方頁面：https://www.takaratomy.co.jp/
+ products/nijisanji-7colors/products/njbp01/\n來源：TCG 發售月曆 htt
+ ps://sanma0618.github.io/tcg-release-calendar/
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/products/njbp01
+ /
+CATEGORIES:にじさんじ 7 Colors Card Game,Takara Tomy
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

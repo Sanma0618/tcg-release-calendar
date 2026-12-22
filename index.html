@@ -53,6 +53,7 @@
           <input id="keyword" type="search" placeholder="搜尋商品名稱或遊戲" autocomplete="off">
         </label>
 
+        <div class="filter-row">
         <div class="filter-panel" id="filterPanel">
           <button class="filter-toggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filterBody">
             <span class="filter-toggle-title">廠商／遊戲篩選</span>
@@ -71,6 +72,8 @@
               <div class="pills" id="gamePills" role="group" aria-label="遊戲篩選"></div>
             </div>
           </div>
+        </div>
+          <button class="btn subscribe-btn" id="subscribeBtn" type="button" aria-haspopup="dialog" aria-controls="subBackdrop">📅 訂閱行事曆</button>
         </div>
 
         <p class="hint block">點選有發售商品的日期，會彈出當日完整商品清單。</p>
@@ -110,6 +113,21 @@
       <div class="sheet-body" id="sheetBody"></div>
       <div class="sheet-foot">
         <button class="btn quiet" id="sheetClose" type="button">關閉</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="sheet-backdrop" id="subBackdrop" hidden>
+    <div class="sheet sub-sheet" role="dialog" aria-modal="true" aria-labelledby="subTitle" id="subSheet">
+      <div class="sheet-head">
+        <div class="sheet-title-wrap">
+          <span class="sheet-title" id="subTitle">📅 訂閱行事曆</span>
+        </div>
+        <button class="sheet-x" id="subX" type="button" aria-label="關閉">×</button>
+      </div>
+      <div class="sheet-body sub-body" id="subBody"></div>
+      <div class="sheet-foot">
+        <button class="btn quiet" id="subClose" type="button">關閉</button>
       </div>
     </div>
   </div>

@@ -395,6 +395,9 @@
         a.target = "_blank";
         a.rel = "noopener";
         sd.appendChild(a);
+        var cw = el("div", "cal-cell");
+        cw.appendChild(addCalendarButton(r, c));
+        sd.appendChild(cw);
         tr.appendChild(sd);
         tb.appendChild(tr);
       });
@@ -423,6 +426,244 @@
       box.appendChild(a);
     });
   }
+
+  // ---------- calendar subscription (.ics) ----------
+  var SITE_BASE = "https://sanma0618.github.io/tcg-release-calendar/";
+  var ICS_UID_DOMAIN = "tcg-release-calendar.sanma0618.github.io";
+  var ICS_PRODID = "-//Sanma0618//TCG Release Calendar//ZH";
+
+  // SHA-1 (UTF-8), synchronous so the download stays inside the tap gesture.
+  function sha1Hex(str) {
+    var bytes = Array.from(new TextEncoder().encode(str));
+    var bitLen = bytes.length * 8;
+    bytes.push(0x80);
+    while (bytes.length % 64 !== 56) bytes.push(0);
+    var hi = Math.floor(bitLen / 4294967296), lo = bitLen >>> 0;
+    [hi, lo].forEach(function (v) { bytes.push((v >>> 24) & 255, (v >>> 16) & 255, (v >>> 8) & 255, v & 255); });
+    var h = [0x67452301, 0xefcdab89, 0x98badcfe, 0x10325476, 0xc3d2e1f0];
+    var rol = function (n, s) { return ((n << s) | (n >>> (32 - s))) >>> 0; };
+    for (var off = 0; off < bytes.length; off += 64) {
+      var w = new Array(80);
+      for (var i = 0; i < 16; i++) w[i] = ((bytes[off + i * 4] << 24) | (bytes[off + i * 4 + 1] << 16) | (bytes[off + i * 4 + 2] << 8) | bytes[off + i * 4 + 3]) >>> 0;
+      for (i = 16; i < 80; i++) w[i] = rol(w[i - 3] ^ w[i - 8] ^ w[i - 14] ^ w[i - 16], 1);
+      var a = h[0], b = h[1], c = h[2], d = h[3], e = h[4];
+      for (i = 0; i < 80; i++) {
+        var f, k;
+        if (i < 20) { f = (b & c) | (~b & d); k = 0x5a827999; }
+        else if (i < 40) { f = b ^ c ^ d; k = 0x6ed9eba1; }
+        else if (i < 60) { f = (b & c) | (b & d) | (c & d); k = 0x8f1bbcdc; }
+        else { f = b ^ c ^ d; k = 0xca62c1d6; }
+        var t = (rol(a, 5) + f + e + k + w[i]) >>> 0;
+        e = d; d = c; c = rol(b, 30); b = a; a = t;
+      }
+      h = [(h[0] + a) >>> 0, (h[1] + b) >>> 0, (h[2] + c) >>> 0, (h[3] + d) >>> 0, (h[4] + e) >>> 0];
+    }
+    return h.map(function (x) { return x.toString(16).padStart(8, "0"); }).join("");
+  }
+
+  function icsEscape(v) {
+    return String(v == null ? "" : v).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r\n|\r|\n/g, "\\n");
+  }
+  function icsFold(line) {
+    var enc = new TextEncoder();
+    var out = [], cur = "", len = 0;
+    for (var ch of line) {
+      var n = enc.encode(ch).length;
+      if (len + n > 75) { out.push(cur); cur = " " + ch; len = 1 + n; }
+      else { cur += ch; len += n; }
+    }
+    out.push(cur);
+    return out.join("\r\n");
+  }
+  function icsUid(r) {
+    return r.game + "-" + r.date.replace(/-/g, "") + "-" + sha1Hex(r.game + "|" + r.date + "|" + r.product).slice(0, 8) + "@" + ICS_UID_DOMAIN;
+  }
+  function icsStamp() {
+    var m = /^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}):(\d{2}))?/.exec((data && data.updatedAt) || "");
+    if (!m) return "19700101T000000Z";
+    var t = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +(m[4] || 0) - 8, +(m[5] || 0)));
+    return t.toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
+  }
+  function icsNextDay(date) {
+    var p = date.split("-").map(Number);
+    var d = new Date(Date.UTC(p[0], p[1] - 1, p[2] + 1));
+    return d.getUTCFullYear() + String(d.getUTCMonth() + 1).padStart(2, "0") + String(d.getUTCDate()).padStart(2, "0");
+  }
+  function srcById(id) {
+    var list = (sources && sources.games) || [];
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+    return null;
+  }
+  function icsEventLines(r, c) {
+    var g = c.gameById[r.game];
+    var name = (g && g.name) || r.gameName || r.game;
+    var publisher = (g && g.publisher) || (srcById(r.game) || {}).publisher || "";
+    var desc = ["遊戲：" + name];
+    if (publisher) desc.push("發行商：" + publisher);
+    if (r.note) desc.push("版本：" + r.note);
+    var url = /^https?:\/\//i.test(r.source || "") ? r.source : "";
+    if (url) desc.push("官方頁面：" + url);
+    desc.push("來源：TCG 發售月曆 " + SITE_BASE);
+    var lines = [
+      "BEGIN:VEVENT",
+      "UID:" + icsUid(r),
+      "DTSTAMP:" + icsStamp(),
+      "DTSTART;VALUE=DATE:" + r.date.replace(/-/g, ""),
+      "DTEND;VALUE=DATE:" + icsNextDay(r.date),
+      "SUMMARY:" + icsEscape("[" + cellTag(r.game, g, r.gameName) + "] " + r.product),
+      "DESCRIPTION:" + icsEscape(desc.join("\n"))
+    ];
+    if (url) lines.push("URL:" + url);
+    var cats = [name].concat(publisher ? [publisher] : []);
+    lines.push("CATEGORIES:" + cats.map(icsEscape).join(","));
+    lines.push("TRANSP:TRANSPARENT");
+    lines.push("END:VEVENT");
+    return lines;
+  }
+  function buildIcs(calname, events, c) {
+    var lines = [
+      "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:" + ICS_PRODID, "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+      "X-WR-CALNAME:" + icsEscape(calname),
+      "X-WR-CALDESC:" + icsEscape("TCG 卡牌商品發售日（" + SITE_BASE + "）"),
+      "X-WR-TIMEZONE:Asia/Taipei", "REFRESH-INTERVAL;VALUE=DURATION:P1D", "X-PUBLISHED-TTL:P1D"
+    ];
+    events.forEach(function (r) { lines = lines.concat(icsEventLines(r, c)); });
+    lines.push("END:VCALENDAR");
+    return lines.map(icsFold).join("\r\n") + "\r\n";
+  }
+  function safeFileName(s) { return String(s).replace(/[\\/:*?"<>|\s]+/g, "_"); }
+  function downloadIcs(text, filename) {
+    var blob = new Blob([text], { type: "text/calendar;charset=utf-8" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    a.rel = "noopener";
+    a.style.display = "none";
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { a.remove(); URL.revokeObjectURL(url); }, 4000);
+  }
+  function addCalendarButton(r, c) {
+    var g = c.gameById[r.game];
+    var b = el("button", "cal-add", "+ 行事曆");
+    b.type = "button";
+    b.title = "將此商品加入手機行事曆（下載單筆 .ics）";
+    b.setAttribute("aria-label", "加入行事曆：" + r.date + " " + r.product);
+    b.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var text = buildIcs("TCG 發售月曆 - " + ((g && g.name) || r.gameName || r.game), [r], c);
+      downloadIcs(text, safeFileName(cellTag(r.game, g, r.gameName)) + "-" + r.date.replace(/-/g, "") + ".ics");
+      var self = this;
+      self.textContent = "✓ 已產生";
+      setTimeout(function () { self.textContent = "+ 行事曆"; }, 1800);
+    });
+    return b;
+  }
+
+  function copyText(text, btn, label) {
+    var done = function () {
+      btn.textContent = "已複製";
+      btn.classList.add("copied");
+      setTimeout(function () { btn.textContent = label; btn.classList.remove("copied"); }, 1600);
+    };
+    var fallback = function () {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) { window.prompt("請複製網址：", text); }
+      ta.remove();
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback);
+    else fallback();
+  }
+  function subRow(opts) {
+    var row = el("div", "sub-row" + (opts.featured ? " featured" : ""));
+    var info = el("div", "sub-info");
+    var name = el("div", "sub-name");
+    if (opts.color) { var dot = el("span", "dot"); dot.style.background = opts.color; name.appendChild(dot); }
+    name.appendChild(el("span", null, opts.name));
+    if (opts.tag) name.appendChild(el("span", "sub-tag", opts.tag));
+    info.appendChild(name);
+    info.appendChild(el("div", "sub-count", opts.count + " 筆發售"));
+    row.appendChild(info);
+    var acts = el("div", "sub-actions");
+    var sub = el("a", "btn sub-btn" + (opts.featured ? " primary" : ""), "訂閱");
+    sub.href = "webcal://" + SITE_BASE.replace(/^https?:\/\//, "") + "ics/" + opts.file;
+    sub.setAttribute("aria-label", "訂閱 " + opts.name);
+    acts.appendChild(sub);
+    var https = SITE_BASE + "ics/" + opts.file;
+    var label = opts.featured ? "複製網址" : "複製";
+    var cp = el("button", "btn sub-copy", label);
+    cp.type = "button";
+    cp.setAttribute("aria-label", "複製 " + opts.name + " 的訂閱網址");
+    cp.addEventListener("click", function () { copyText(https, this, label); });
+    acts.appendChild(cp);
+    row.appendChild(acts);
+    return row;
+  }
+
+  var subOpen = false, subFocus = null, lastCtx = null;
+  function filtersActive(c) {
+    return c.activePublishers.length > 0 || c.activeGames.length > 0 || c.activeHidden.length > 0 || state.keyword.trim() !== "";
+  }
+  function renderSubscribe(c) {
+    var back = $("subBackdrop");
+    if (!subOpen) {
+      if (!back.hidden) {
+        back.hidden = true;
+        if (!state.selectedDate) document.body.classList.remove("sheet-open");
+        if (subFocus && subFocus.focus) { try { subFocus.focus(); } catch (e) {} }
+      }
+      return;
+    }
+    var body = $("subBody");
+    var scroll = body.scrollTop;
+    var wasHidden = back.hidden;
+    body.innerHTML = "";
+    body.appendChild(el("p", "sub-hint", "iPhone 點「訂閱」會直接開啟內建行事曆並自動同步；Google 日曆可點「複製網址」後在電腦版「以網址新增」。"));
+    body.appendChild(subRow({ featured: true, name: "全部遊戲（" + c.games.length + " 款）", count: c.releases.length, file: "all.ics" }));
+
+    var exp = el("div", "sub-export");
+    var active = filtersActive(c);
+    var eb = el("button", "btn", "⬇ 下載" + (active ? "目前篩選結果" : "全部發售") + " (.ics)");
+    eb.type = "button";
+    eb.id = "subExport";
+    eb.disabled = c.filtered.length === 0;
+    eb.addEventListener("click", function () {
+      var rows = c.filtered.slice().sort(function (a, b) { return a.date.localeCompare(b.date) || a.game.localeCompare(b.game) || a.product.localeCompare(b.product); });
+      downloadIcs(buildIcs("TCG 發售月曆" + (active ? "（篩選結果）" : "（全部）"), rows, c), "TCG-calendar-" + (active ? "filtered-" : "all-") + TODAY.replace(/-/g, "") + ".ics");
+    });
+    exp.appendChild(eb);
+    exp.appendChild(el("span", "sub-export-note", (active ? "目前篩選：" + c.filtered.length + " 筆" : "未套用篩選：全部 " + c.filtered.length + " 筆") + "。一次性匯出，之後不會自動更新。"));
+    body.appendChild(exp);
+
+    c.publishers.forEach(function (p) {
+      var group = el("div", "sub-group");
+      var gs = c.games.filter(function (g) { return g.publisher === p; });
+      group.appendChild(el("div", "sub-pub", p + "（" + gs.length + " 款）"));
+      gs.forEach(function (g) {
+        group.appendChild(subRow({ name: g.name, tag: cellTag(g.id, g), color: c.colors[g.id] || "#888", count: c.gameCounts[g.id] || 0, file: g.id + ".ics" }));
+      });
+      body.appendChild(group);
+    });
+    var others = c.games.filter(function (g) { return !g.publisher; });
+    if (others.length) {
+      var og = el("div", "sub-group");
+      og.appendChild(el("div", "sub-pub", "其他"));
+      others.forEach(function (g) { og.appendChild(subRow({ name: g.name, tag: cellTag(g.id, g), color: c.colors[g.id] || "#888", count: c.gameCounts[g.id] || 0, file: g.id + ".ics" })); });
+      body.appendChild(og);
+    }
+    back.hidden = false;
+    document.body.classList.add("sheet-open");
+    if (wasHidden) { subFocus = document.activeElement; body.scrollTop = 0; $("subX").focus(); }
+    else body.scrollTop = scroll;
+  }
+  function openSubscribe() { if (state.selectedDate) closeSheet(); subOpen = true; render(); }
+  function closeSubscribe() { subOpen = false; render(); }
 
   var lastFocus = null;
   function renderSheet(c) {
@@ -466,6 +707,9 @@
       a.rel = "noopener";
       note.appendChild(a);
       it.appendChild(note);
+      var act = el("div", "sheet-actions");
+      act.appendChild(addCalendarButton(r, c));
+      it.appendChild(act);
       body.appendChild(it);
     });
     back.hidden = false;
@@ -500,6 +744,8 @@
     renderTable(c);
     renderLinks(c);
     renderSheet(c);
+    lastCtx = c;
+    renderSubscribe(c);
   }
 
   // ---------- theme ----------
@@ -529,7 +775,15 @@
   $("sheetX").addEventListener("click", closeSheet);
   $("sheetClose").addEventListener("click", closeSheet);
   $("sheetBackdrop").addEventListener("click", function (e) { if (e.target === this) closeSheet(); });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && state.selectedDate) closeSheet(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    if (subOpen) closeSubscribe();
+    else if (state.selectedDate) closeSheet();
+  });
+  $("subscribeBtn").addEventListener("click", openSubscribe);
+  $("subX").addEventListener("click", closeSubscribe);
+  $("subClose").addEventListener("click", closeSubscribe);
+  $("subBackdrop").addEventListener("click", function (e) { if (e.target === this) closeSubscribe(); });
 
   // ---------- collapsible filter panel (collapsed by default) ----------
   $("filterToggle").addEventListener("click", function () {

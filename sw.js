@@ -1,5 +1,5 @@
 /* TCG 發售月曆 service worker */
-const VERSION = "v4";
+const VERSION = "v5";
 const STATIC_CACHE = "tcg-static-" + VERSION;
 const DATA_CACHE = "tcg-data-" + VERSION;
 const PRECACHE = [
@@ -73,6 +73,8 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET") return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  // Calendar subscription files: never intercept or cache, always fetch fresh from the network.
+  if (url.pathname.indexOf("/ics/") !== -1 || url.pathname.endsWith(".ics")) return;
   if (isData(url)) event.respondWith(networkFirst(request));
   else event.respondWith(staleWhileRevalidate(request));
 });
