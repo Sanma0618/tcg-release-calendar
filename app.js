@@ -413,14 +413,14 @@
     $("sitesSection").hidden = c.games.length === 0;
     c.games.forEach(function (g) {
       var a = el("a", "link-card");
-      a.href = safeUrl(g.source);
+      a.href = safeUrl(g.linkUrl || g.source);
       a.target = "_blank";
       a.rel = "noopener";
       var t = el("span", "t");
       var dot = el("span", "dot");
       dot.style.background = c.colors[g.id] || "#888";
       t.appendChild(dot);
-      t.appendChild(el("span", null, g.name));
+      t.appendChild(el("span", null, g.linkLabel || g.name));
       a.appendChild(t);
       a.appendChild(el("span", "s", g.publisher ? g.publisher + " · " + g.shortName : g.shortName));
       box.appendChild(a);

@@ -19,7 +19,9 @@
       "shortName": "Vanguard",
       "publisher": "Bushiroad",
       "source": "https://cf-vanguard.com/",
-      "releasePageHint": "https://cf-vanguard.com/products/"
+      "releasePageHint": "https://cf-vanguard.com/products/",
+      "linkLabel": "「カードファイト!! ヴァンガード」 TCG公式サイト",
+      "linkUrl": "https://cf-vanguard.com/tcg/"
     },
     {
       "id": "ws",

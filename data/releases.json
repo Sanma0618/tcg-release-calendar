@@ -6,7 +6,9 @@
       "name": "ヴァンガード",
       "shortName": "Vanguard",
       "publisher": "Bushiroad",
-      "source": "https://cf-vanguard.com/"
+      "source": "https://cf-vanguard.com/",
+      "linkLabel": "「カードファイト!! ヴァンガード」 TCG公式サイト",
+      "linkUrl": "https://cf-vanguard.com/tcg/"
     },
     {
       "id": "ws",
