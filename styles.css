@@ -486,8 +486,8 @@ body.sheet-open { overflow: hidden; }
 .sub-actions { display: flex; gap: 6px; flex-shrink: 0; }
 .sub-actions .btn { padding: 6px 10px; font-size: 13px; min-height: 34px; }
 .sub-google { border-color: var(--border-focus); }
+.sub-btn { border-color: #ef4444; }
 .sub-btn.primary { background: var(--border-focus); border-color: var(--border-focus); color: #fff; font-weight: 600; }
-.sub-copy.copied { color: var(--text); border-color: var(--border-focus); }
 .sub-export { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
 .sub-export .btn { min-height: 36px; }
 .sub-export-note { color: var(--text-3); font-size: 12px; line-height: 16px; }

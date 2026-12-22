@@ -594,25 +594,6 @@
     return box;
   }
 
-  function copyText(text, btn, label) {
-    var done = function () {
-      btn.textContent = "已複製";
-      btn.classList.add("copied");
-      setTimeout(function () { btn.textContent = label; btn.classList.remove("copied"); }, 1600);
-    };
-    var fallback = function () {
-      var ta = document.createElement("textarea");
-      ta.value = text;
-      ta.setAttribute("readonly", "");
-      ta.style.position = "fixed"; ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.select();
-      try { document.execCommand("copy"); done(); } catch (e) { window.prompt("請複製網址：", text); }
-      ta.remove();
-    };
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback);
-    else fallback();
-  }
   function subRow(opts) {
     var row = el("div", "sub-row" + (opts.featured ? " featured" : ""));
     var info = el("div", "sub-info");
@@ -637,14 +618,6 @@
     g.title = "開啟 Google 日曆並確認新增這個訂閱";
     g.setAttribute("aria-label", "用 Google 日曆訂閱 " + opts.name);
     acts.appendChild(g);
-    var https = SITE_BASE + "ics/" + opts.file;
-    var label = "複製";
-    var cp = el("button", "btn sub-copy", label);
-    cp.type = "button";
-    cp.title = "複製訂閱網址（https）";
-    cp.setAttribute("aria-label", "複製 " + opts.name + " 的訂閱網址");
-    cp.addEventListener("click", function () { copyText(https, this, label); });
-    acts.appendChild(cp);
     row.appendChild(acts);
     return row;
   }
