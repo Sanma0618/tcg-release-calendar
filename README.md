@@ -1,6 +1,6 @@
 # TCG 發售月曆
 
-整理武士道（Bushiroad）、タカラトミー（Takara Tomy）、スクウェア・エニックス（Square Enix）、バンダイ（BANDAI）、Game & Co.（Xross Stars）旗下 TCG 的**日文版**卡牌商品發售日，以及 Grand Archive（Weebs of the Shore，目前僅有英語版）的官方發售日。
+整理武士道（Bushiroad）、タカラトミー（Takara Tomy）、スクウェア・エニックス（Square Enix）、バンダイ（BANDAI）、Game & Co.（Xross Stars）旗下 TCG 的**日文版**卡牌商品發售日，以及 Grand Archive（Weebs of the Shore，目前僅有英語版）、ポケモンカードゲーム（Pokémon）的官方發售日與魔法風雲會（Wizards of the Coast，依繁體中文官網列出的上市日期）。
 純靜態網頁（HTML / CSS / JavaScript，不需建置）。
 
 **網址：https://sanma0618.github.io/tcg-release-calendar/**
@@ -31,7 +31,7 @@
 ## 資料更新
 
 - **自動更新**：GitHub Actions 每週一 09:00（UTC+8）執行 `scripts/update_releases.py`，到各遊戲官網尋找新公布、且有確切日期的卡牌商品並加入 `data/releases.json`，有變更才提交並重新部署網站。
-- **手動更新**：打開 [Update release data 工作流程](https://github.com/Sanma0618/tcg-release-calendar/actions/workflows/update-releases.yml) → 右側「Run workflow」→「Run workflow」。網站右上角的「手動更新資料」按鈕也會直接連到這裡（需要登入有權限的 GitHub 帳號）。
+- **手動更新**：打開 [Update release data 工作流程](https://github.com/Sanma0618/tcg-release-calendar/actions/workflows/update-releases.yml) → 右側「Run workflow」→「Run workflow」。網站最下方（官方網站之後）的「手動更新資料」按鈕也會直接連到這裡（需要登入有權限的 GitHub 帳號）。
 - 在本機測試：`python3 scripts/update_releases.py --dry-run`（只顯示會新增什麼，不寫檔）。
 - 手動修改資料後可執行 `python3 scripts/generate_ics.py` 重新產生 `ics/` 訂閱檔。
 

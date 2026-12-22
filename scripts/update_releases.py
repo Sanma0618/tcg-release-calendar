@@ -60,6 +60,8 @@ LISTING_URLS = {
     "naruto": "https://www.naruto-cardgame.com/jp/products/",
     "xrossstars": "https://xross-stars.com/product",
     "grandarchive": "https://www.gatcg.com/article/products",
+    "pokemon": "https://www.pokemon-card.com/products/",
+    "mtg": "https://magic.wizards.com/zh-Hant/products",
 }
 
 # ---------------------------------------------------------------- HTML tree
@@ -203,7 +205,7 @@ NOT_RELEASE_DATE = re.compile(r"受注開始|予約開始|予約受付|注文開
 ACCESSORY = re.compile(
     r"周辺|サプライ|スリーブ|プロテクト|デッキケース|カードケース|ストレージ|プレイマット|ラバーマット|デッキホルダー|"
     r"バインダー|クリアポケット|ローダー|アクセサリ|オフィシャルカードケース|コレクションファイル|カードファイル|"
-    r"ケースセット|supply|accessor|goods|sleeve",
+    r"ケースセット|フィギュア|supply|accessor|goods|sleeve",
     re.I,
 )
 
@@ -655,6 +657,62 @@ def sync_games(sources, releases):
     return added
 
 
+def pokemon_extract(fetch, window_from):
+    """ポケモンカードゲーム：商品列表由 JSON API（/products/resultAPI.php）提供，依發售日由新到舊排序。"""
+    base = "https://www.pokemon-card.com"
+    items, seen = [], set()
+    for pt in ("expansion", "construction", "others"):
+        page = 1
+        while page <= 5:
+            data = json.loads(fetch(f"{base}/products/resultAPI.php?productType={pt}&page={page}"))
+            prods = data.get("products") or []
+            oldest = None
+            for pr in prods:
+                title = clean_text(html.unescape(pr.get("productTitle") or ""))
+                rd = pr.get("releaseDate") or ""
+                m = re.search(r"(20\d\d)\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日", rd)
+                if not m or not title:
+                    continue
+                date = dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+                oldest = date if oldest is None or date < oldest else oldest
+                link = pr.get("link_detailPage") or ""
+                url = urljoin(base + "/", link) if link else LISTING_URLS["pokemon"]
+                key = (date.isoformat(), title)
+                if key in seen:
+                    continue
+                seen.add(key)
+                items.append({"date": date.isoformat(), "title": title, "category": pr.get("productType") or "", "url": url})
+            if page >= int(data.get("maxPage") or 1):
+                break
+            if oldest is not None and oldest < window_from:
+                break
+            page += 1
+    return items
+
+
+def mtg_extract(fetch, window_from):
+    """魔法風雲會（繁中官網）：產品卡片內含日期 <span>2027年2月5日</span>、<h3>系列名</h3> 與系列頁連結。"""
+    base = LISTING_URLS["mtg"]
+    text = fetch(base)
+    items, seen = [], set()
+    card_rx = re.compile(
+        r"<span[^>]*>\s*(20\d\d)年\s*(\d{1,2})月\s*(\d{1,2})日\s*</span>\s*<h3[^>]*>(.*?)</h3>(.{0,3000}?)</swiper-slide>",
+        re.S,
+    )
+    for m in card_rx.finditer(text):
+        title = clean_text(html.unescape(re.sub(r"<[^>]+>", "", m.group(4))))
+        if not title:
+            continue
+        href = re.search(r'href="([^"]+)"', m.group(5))
+        url = urljoin(base, html.unescape(href.group(1))) if href else base
+        date = dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3))).isoformat()
+        if (date, title) in seen:
+            continue
+        seen.add((date, title))
+        items.append({"date": date, "title": title, "category": "", "url": url})
+    return items
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="只顯示變更，不寫入檔案")
@@ -706,6 +764,10 @@ def main():
                     found = fftcg_extract(fetch, window_from)
                 elif gid == "grandarchive":
                     found = ga_extract(fetch, window_from)
+                elif gid == "pokemon":
+                    found = pokemon_extract(fetch, window_from)
+                elif gid == "mtg":
+                    found = mtg_extract(fetch, window_from)
                 else:
                     found = generic_extract(fetch(url), url, window_from)
             except Exception as e:  # noqa: BLE001
@@ -755,7 +817,7 @@ def main():
                     "game": gid,
                     "gameName": game_names.get(gid, g.get("name", gid)),
                     "product": title,
-                    "note": "英語版" if gid == "grandarchive" else "日本語版",
+                    "note": "英語版" if gid == "grandarchive" else ("官方上市日期" if gid == "mtg" else "日本語版"),
                     "source": it.get("url") or url,
                 }
                 added_here.append(entry)

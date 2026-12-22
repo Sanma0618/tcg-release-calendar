@@ -517,3 +517,6 @@ td:has(.cal-cell) { white-space: nowrap; }
   .subscribe-btn { padding: 9px 10px; font-size: 13px; }
   .sub-actions .btn { padding: 6px 9px; }
 }
+
+/* manual update button moved to the bottom, after official site links */
+.manual-update-row { margin-top: 24px; display: flex; justify-content: center; }

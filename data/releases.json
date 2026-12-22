@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 01:21 (UTC+8)",
+  "updatedAt": "2026-12-22 19:30 (UTC+8)",
   "games": [
     {
       "id": "vg",
@@ -170,6 +170,20 @@
       "shortName": "Grand Archive TCG",
       "publisher": "Weebs of the Shore",
       "source": "https://www.gatcg.com/article/products"
+    },
+    {
+      "id": "pokemon",
+      "name": "ポケモンカードゲーム",
+      "shortName": "Pokémon Card Game",
+      "publisher": "Pokémon",
+      "source": "https://www.pokemon-card.com/products/"
+    },
+    {
+      "id": "mtg",
+      "name": "魔法風雲會",
+      "shortName": "Magic: The Gathering",
+      "publisher": "Wizards of the Coast",
+      "source": "https://magic.wizards.com/zh-Hant/products"
     }
   ],
   "releases": [
@@ -566,6 +580,14 @@
       "source": "https://ws-rose.com/products/nkp"
     },
     {
+      "date": "2027-02-05",
+      "game": "mtg",
+      "gameName": "魔法風雲會",
+      "product": "Nauctis: The Sunken Realm",
+      "note": "官方上市日期",
+      "source": "https://magic.wizards.com/zh-hant/products/nauctis-the-sunken-realm"
+    },
+    {
       "date": "2027-02-12",
       "game": "ws",
       "gameName": "ヴァイスシュヴァルツ",
@@ -782,6 +804,14 @@
       "source": "https://www.battlespirits.com/product/booster/booster-26reb01.php"
     },
     {
+      "date": "2027-04-09",
+      "game": "mtg",
+      "gameName": "魔法風雲會",
+      "product": "魔法風雲會|漫威：黑暗神書命運",
+      "note": "官方上市日期",
+      "source": "https://magic.wizards.com/zh-hant/products/marvel/marvel-darkhold-destiny"
+    },
+    {
       "date": "2027-04-10",
       "game": "naruto",
       "gameName": "NARUTOカードゲーム",
@@ -860,6 +890,14 @@
       "product": "ブースターパック「AKABEi SOFT2」",
       "note": "日本語版",
       "source": "https://ws-rose.com/news/post-48"
+    },
+    {
+      "date": "2027-06-04",
+      "game": "mtg",
+      "gameName": "魔法風雲會",
+      "product": "Kamigawa: Titanbreach",
+      "note": "官方上市日期",
+      "source": "https://magic.wizards.com/zh-hant/products/kamigawa-titanbreach"
     },
     {
       "date": "2027-06-26",

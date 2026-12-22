@@ -234,6 +234,27 @@
       "color": "#65a30d",
       "cellTag": "GA",
       "note": "目前僅有英語版，以英語版官方發售日收錄"
+    },
+    {
+      "id": "pokemon",
+      "name": "ポケモンカードゲーム",
+      "shortName": "Pokémon Card Game",
+      "publisher": "Pokémon",
+      "source": "https://www.pokemon-card.com/products/",
+      "releasePageHint": "https://www.pokemon-card.com/products/（商品資料由 /products/resultAPI.php 提供）",
+      "color": "#facc15",
+      "cellTag": "PKM"
+    },
+    {
+      "id": "mtg",
+      "name": "魔法風雲會",
+      "shortName": "Magic: The Gathering",
+      "publisher": "Wizards of the Coast",
+      "source": "https://magic.wizards.com/zh-Hant/products",
+      "releasePageHint": "https://magic.wizards.com/zh-Hant/products",
+      "color": "#a78bfa",
+      "cellTag": "MTG",
+      "note": "依繁體中文官網產品頁列出的上市日期收錄"
     }
   ]
 }

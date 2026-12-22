@@ -39,6 +39,7 @@ CELL_TAG = {
     "conan": "コナン", "haikyu": "ハイキュー", "fftcg": "FFTCG", "onepiece": "OPCG",
     "unionarena": "UA", "battlespirits": "BS", "digimon": "DCG", "dbsfw": "DBFW",
     "gundam": "GCG", "naruto": "ナルト", "xrossstars": "XS", "grandarchive": "GA",
+    "pokemon": "PKM", "mtg": "MTG",
 }
 
 

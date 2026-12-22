@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>TCG 發售月曆</title>
-  <meta name="description" content="整理武士道、タカラトミー、スクウェア・エニックス、バンダイ、Game & Co. 等旗下 TCG 的日文版發售日與 Grand Archive 的發售日，可依月份、發行商與遊戲篩選。">
+  <meta name="description" content="整理武士道、タカラトミー、スクウェア・エニックス、バンダイ、Game & Co.、Pokémon 等旗下 TCG 的日文版發售日與 Grand Archive、魔法風雲會的發售日，可依月份、發行商與遊戲篩選。">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="./manifest.webmanifest">
@@ -29,11 +29,10 @@
     <header class="header">
       <div class="header-text">
         <h1>TCG 發售月曆</h1>
-        <p class="summary">整理武士道、タカラトミー、スクウェア・エニックス、バンダイ、Game & Co. 等旗下 TCG 的日文版發售日與 Grand Archive 的發售日，可依月份、發行商與遊戲篩選。</p>
+        <p class="summary">整理武士道、タカラトミー、スクウェア・エニックス、バンダイ、Game & Co.、Pokémon 等旗下 TCG 的日文版發售日與 Grand Archive、魔法風雲會的發售日，可依月份、發行商與遊戲篩選。</p>
         <p class="meta" id="meta"></p>
       </div>
       <div class="header-actions">
-        <a class="btn" id="manualUpdate" href="https://github.com/Sanma0618/tcg-release-calendar/actions/workflows/update-releases.yml" target="_blank" rel="noopener" title="在 GitHub Actions 手動執行更新">↻ 手動更新資料</a>
         <button class="btn icon-btn" id="themeToggle" type="button" aria-label="切換深色／淺色模式" title="切換深色／淺色模式">🌙</button>
       </div>
     </header>
@@ -91,6 +90,10 @@
       <section class="section" aria-labelledby="sitesHeading" id="sitesSection">
         <div class="section-head"><h2 id="sitesHeading">官方網站</h2></div>
         <div class="link-cards" id="linkCards"></div>
+      </section>
+
+      <section class="manual-update-row" aria-label="手動更新資料">
+        <a class="btn" id="manualUpdate" href="https://github.com/Sanma0618/tcg-release-calendar/actions/workflows/update-releases.yml" target="_blank" rel="noopener" title="在 GitHub Actions 手動執行更新">↻ 手動更新資料</a>
       </section>
     </main>
 
