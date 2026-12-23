@@ -62,6 +62,7 @@ LISTING_URLS = {
     "grandarchive": "https://www.gatcg.com/article/products",
     "pokemon": "https://www.pokemon-card.com/products/",
     "mtg": "https://magic.wizards.com/zh-Hant/products",
+    "yugioh": "https://www.yugioh-card.com/japan/products/",
 }
 
 # ---------------------------------------------------------------- HTML tree
@@ -713,6 +714,40 @@ def mtg_extract(fetch, window_from):
     return items
 
 
+def yugioh_extract(fetch, window_from):
+    """遊戯王OCG（日本語版）：商品清單以 JavaScript 物件內嵌在列表頁中，例如
+    p[1]={"id":"cg2215",...,"class-name":"基本パック","title":"...","release-date":"2027年4月24日(土)","url":"paso",...}。
+    只收有確切日期的卡牌商品；「デュエリストアイテム」（卡套、卡盒、掛軸等周邊）與只寫「下旬」等沒有日期的商品略過。
+    尚未公開商品頁的新商品沒有連結，改連到列表頁。"""
+    base = LISTING_URLS["yugioh"]
+    text = fetch(base)
+    items, seen = [], set()
+    for m in re.finditer(r"p\[\d+\]\s*=\s*(\{.*?\});", text):
+        raw = re.sub(r":\s*'([^']*)'", lambda mm: ":" + json.dumps(mm.group(1)), m.group(1))
+        try:
+            it = json.loads(raw)
+        except ValueError:
+            continue
+        if (it.get("class-key") or "") == "item" or "アイテム" in (it.get("class-name") or ""):
+            continue
+        title = clean_text(html.unescape(it.get("title") or ""))
+        title = re.sub(r"\s+", " ", title)
+        dm = re.search(r"(20\d\d)\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日", it.get("release-date") or "")
+        if not title or not dm:
+            continue
+        link = (it.get("url") or "").strip()
+        if (it.get("detail") or "") == "page" and link and not link.startswith("#"):
+            url = urljoin(base, link.rstrip("/") + "/")
+        else:
+            url = base
+        date = dt.date(int(dm.group(1)), int(dm.group(2)), int(dm.group(3))).isoformat()
+        if (date, title) in seen:
+            continue
+        seen.add((date, title))
+        items.append({"date": date, "title": title, "category": it.get("class-name") or "", "url": url})
+    return items
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="只顯示變更，不寫入檔案")
@@ -768,6 +803,8 @@ def main():
                     found = pokemon_extract(fetch, window_from)
                 elif gid == "mtg":
                     found = mtg_extract(fetch, window_from)
+                elif gid == "yugioh":
+                    found = yugioh_extract(fetch, window_from)
                 else:
                     found = generic_extract(fetch(url), url, window_from)
             except Exception as e:  # noqa: BLE001

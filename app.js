@@ -3,10 +3,10 @@
   "use strict";
 
   var GAME_COLORS = {
-    vg: "#3b82f6", ws: "#a855f7", wsr: "#ec4899", sve: "#10b981", ll: "#eab308", pw: "#06b6d4",
+    vg: "#3b82f6", ws: "#a855f7", wsr: "#ec4899", sve: "#10b981", ll: "#ca8a04", pw: "#06b6d4",
     holo: "#f43f5e", god: "#f97316", dm: "#ef4444", wixoss: "#84cc16", horobeat: "#14b8a6",
-    nijisanji: "#6366f1", conan: "#d946ef", haikyu: "#0ea5e9", fftcg: "#94a3b8", onepiece: "#f59e0b",
-    unionarena: "#22c55e", battlespirits: "#c084fc", digimon: "#2563eb", dbsfw: "#b91c1c",
+    nijisanji: "#6366f1", conan: "#a21caf", haikyu: "#0ea5e9", fftcg: "#94a3b8", onepiece: "#0f766e",
+    unionarena: "#15803d", battlespirits: "#c084fc", digimon: "#0369a1", dbsfw: "#b91c1c",
     gundam: "#e879f9", naruto: "#fcd34d"
   };
   var FALLBACK_COLORS = ["#78716c", "#a3a3a3", "#65a30d", "#92400e", "#be185d", "#475569"];
@@ -16,7 +16,8 @@
     fftcg: "FFTCG", onepiece: "OPCG", unionarena: "UA", battlespirits: "BS", digimon: "DCG",
     dbsfw: "DBFW", gundam: "GCG", naruto: "ナルト",
     xrossstars: "XS", grandarchive: "GA",
-    pokemon: "PKM", mtg: "MTG"
+    pokemon: "PKM", mtg: "MTG",
+    yugioh: "YGO"
   };
   var WEEKDAYS = ["日", "一", "二", "三", "四", "五", "六"];
   var RANGE_START = "2026-12";

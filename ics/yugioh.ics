@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sanma0618//TCG Release Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TCG 發售月曆 - 遊戯王OCGデュエルモンスターズ
+X-WR-CALDESC:TCG 卡牌商品發售日（https://sanma0618.github.io/tcg-re
+ lease-calendar/）
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:yugioh-20261205-f8802734@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261223T021600Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:[YGO] THE CHRONICLES DECK DX マギストス
+DESCRIPTION:遊戲：遊戯王OCGデュエルモンスターズ\n發行商
+ ：Konami\n版本：日本語版\n官方頁面：https://www.yugioh-card.c
+ om/japan/products/ch03/\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.yugioh-card.com/japan/products/ch03/
+CATEGORIES:遊戯王OCGデュエルモンスターズ,Konami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yugioh-20261219-fea88289@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261223T021600Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[YGO] PREMIUM PACK 2027
+DESCRIPTION:遊戲：遊戯王OCGデュエルモンスターズ\n發行商
+ ：Konami\n版本：日本語版\n官方頁面：https://www.yugioh-card.c
+ om/japan/products/27pp/\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.yugioh-card.com/japan/products/27pp/
+CATEGORIES:遊戯王OCGデュエルモンスターズ,Konami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yugioh-20261219-1e1ac602@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261223T021600Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[YGO] Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE 
+ BOX
+DESCRIPTION:遊戲：遊戯王OCGデュエルモンスターズ\n發行商
+ ：Konami\n版本：日本語版\n官方頁面：https://www.yugioh-card.c
+ om/japan/products/mvb1/\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.yugioh-card.com/japan/products/mvb1/
+CATEGORIES:遊戯王OCGデュエルモンスターズ,Konami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yugioh-20270123-292b72b6@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261223T021600Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:[YGO] PRIDE AND SOUL
+DESCRIPTION:遊戲：遊戯王OCGデュエルモンスターズ\n發行商
+ ：Konami\n版本：日本語版\n官方頁面：https://www.yugioh-card.c
+ om/japan/products/paso/\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.yugioh-card.com/japan/products/paso/
+CATEGORIES:遊戯王OCGデュエルモンスターズ,Konami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yugioh-20270227-65187170@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261223T021600Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[YGO] RARITY COLLECTION -CLIMAX SCENE EDITION-
+DESCRIPTION:遊戲：遊戯王OCGデュエルモンスターズ\n發行商
+ ：Konami\n版本：日本語版\n官方頁面：https://www.yugioh-card.c
+ om/japan/products/rc05/\n來源：TCG 發售月曆 https://sanma0618.githu
+ b.io/tcg-release-calendar/
+URL:https://www.yugioh-card.com/japan/products/rc05/
+CATEGORIES:遊戯王OCGデュエルモンスターズ,Konami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yugioh-20270327-42d9b336@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261223T021600Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:[YGO] ENCOUNTER DECK
+DESCRIPTION:遊戲：遊戯王OCGデュエルモンスターズ\n發行商
+ ：Konami\n版本：日本語版\n官方頁面：https://www.yugioh-card.c
+ om/japan/products/\n來源：TCG 發售月曆 https://sanma0618.github.io/
+ tcg-release-calendar/
+URL:https://www.yugioh-card.com/japan/products/
+CATEGORIES:遊戯王OCGデュエルモンスターズ,Konami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yugioh-20270424-016133c8@tcg-release-calendar.sanma0618.github.io
+DTSTAMP:20261223T021600Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:[YGO] HEROIC SPECTACLE
+DESCRIPTION:遊戲：遊戯王OCGデュエルモンスターズ\n發行商
+ ：Konami\n版本：日本語版\n官方頁面：https://www.yugioh-card.c
+ om/japan/products/\n來源：TCG 發售月曆 https://sanma0618.github.io/
+ tcg-release-calendar/
+URL:https://www.yugioh-card.com/japan/products/
+CATEGORIES:遊戯王OCGデュエルモンスターズ,Konami
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

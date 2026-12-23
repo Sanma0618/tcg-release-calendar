@@ -40,6 +40,7 @@ CELL_TAG = {
     "unionarena": "UA", "battlespirits": "BS", "digimon": "DCG", "dbsfw": "DBFW",
     "gundam": "GCG", "naruto": "ナルト", "xrossstars": "XS", "grandarchive": "GA",
     "pokemon": "PKM", "mtg": "MTG",
+    "yugioh": "YGO",
 }
 
 

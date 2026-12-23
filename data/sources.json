@@ -121,7 +121,7 @@
       "publisher": "Takara Tomy",
       "source": "https://www.takaratomy.co.jp/products/conan-cardgame/",
       "releasePageHint": "https://www.takaratomy.co.jp/products/conan-cardgame/products/",
-      "color": "#d946ef",
+      "color": "#a21caf",
       "cellTag": "コナン"
     },
     {
@@ -151,7 +151,7 @@
       "publisher": "BANDAI",
       "source": "https://www.onepiece-cardgame.com/products/",
       "releasePageHint": "https://www.onepiece-cardgame.com/products/",
-      "color": "#f59e0b",
+      "color": "#0f766e",
       "cellTag": "OPCG"
     },
     {
@@ -161,7 +161,7 @@
       "publisher": "BANDAI",
       "source": "https://www.unionarena-tcg.com/jp/products/",
       "releasePageHint": "https://www.unionarena-tcg.com/jp/products/",
-      "color": "#22c55e",
+      "color": "#15803d",
       "cellTag": "UA"
     },
     {
@@ -181,7 +181,7 @@
       "publisher": "BANDAI",
       "source": "https://digimoncard.com/products/",
       "releasePageHint": "https://digimoncard.com/products/",
-      "color": "#2563eb",
+      "color": "#0369a1",
       "cellTag": "DCG"
     },
     {
@@ -242,7 +242,7 @@
       "publisher": "Pokémon",
       "source": "https://www.pokemon-card.com/products/",
       "releasePageHint": "https://www.pokemon-card.com/products/（商品資料由 /products/resultAPI.php 提供）",
-      "color": "#facc15",
+      "color": "#a16207",
       "cellTag": "PKM"
     },
     {
@@ -252,9 +252,19 @@
       "publisher": "Wizards of the Coast",
       "source": "https://magic.wizards.com/zh-Hant/products",
       "releasePageHint": "https://magic.wizards.com/zh-Hant/products",
-      "color": "#a78bfa",
+      "color": "#904068",
       "cellTag": "MTG",
       "note": "依繁體中文官網產品頁列出的上市日期收錄"
+    },
+    {
+      "id": "yugioh",
+      "name": "遊戯王OCGデュエルモンスターズ",
+      "shortName": "Yu-Gi-Oh! OCG",
+      "publisher": "Konami",
+      "source": "https://www.yugioh-card.com/japan/products/",
+      "releasePageHint": "https://www.yugioh-card.com/japan/products/（商品資料內嵌在頁面的 JavaScript 中）",
+      "color": "#78716c",
+      "cellTag": "YGO"
     }
   ]
 }
