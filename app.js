@@ -557,7 +557,7 @@
   }
   function addCalendarButton(r, c) {
     var g = c.gameById[r.game];
-    var b = el("button", "cal-add", "+ 行事曆");
+    var b = el("button", "cal-add", "Apple 日曆");
     b.type = "button";
     b.title = "將此商品加入手機行事曆（下載單筆 .ics）";
     b.setAttribute("aria-label", "加入行事曆：" + r.date + " " + r.product);
@@ -567,7 +567,7 @@
       downloadIcs(text, safeFileName(cellTag(r.game, g, r.gameName)) + "-" + r.date.replace(/-/g, "") + ".ics");
       var self = this;
       self.textContent = "✓ 已產生";
-      setTimeout(function () { self.textContent = "+ 行事曆"; }, 1800);
+      setTimeout(function () { self.textContent = "Apple 日曆"; }, 1800);
     });
     return b;
   }
@@ -587,7 +587,7 @@
       "&details=" + encodeURIComponent(details.join("\n"));
   }
   function googleAddLink(r, c) {
-    var a = el("a", "cal-add cal-google", "+ Google");
+    var a = el("a", "cal-add cal-google", "Google 日曆");
     a.href = googleEventUrl(r, c);
     a.target = "_blank";
     a.rel = "noopener noreferrer";

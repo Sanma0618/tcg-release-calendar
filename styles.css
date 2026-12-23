@@ -495,13 +495,16 @@ body.sheet-open { overflow: hidden; }
 .sub-pub { font-size: 13px; font-weight: 600; color: var(--text-2); margin-top: 4px; }
 .sheet-actions { display: flex; justify-content: flex-end; margin-top: 4px; }
 .cal-actions { display: inline-flex; gap: 6px; align-items: center; flex-wrap: nowrap; justify-content: flex-end; }
+/* keep the pair side by side even in a narrow table column */
+td .cal-cell > .cal-actions { display: flex; width: max-content; margin-left: auto; }
 a.cal-add { text-decoration: none; }
-.cal-google { border-color: var(--border-focus); }
+.cal-add.cal-google { border-color: var(--border-focus); }
+/* per-release buttons match the subscription buttons (.btn + .sub-actions .btn) */
 .cal-add {
   display: inline-flex; align-items: center; justify-content: center;
-  padding: 4px 9px; min-height: 30px; border-radius: var(--radius-md);
-  border: 1px solid var(--border); background: var(--bg); color: var(--text);
-  font-size: 12px; line-height: 18px; cursor: pointer; white-space: nowrap;
+  padding: 6px 10px; min-height: 34px; border-radius: var(--radius-md);
+  border: 1px solid var(--border); border-color: #ef4444; background: var(--bg); color: var(--text);
+  font-size: 13px; line-height: 20px; cursor: pointer; white-space: nowrap;
 }
 .cal-add:hover { background: var(--fill-2); }
 .cal-add:focus-visible { outline: 2px solid var(--border-focus); outline-offset: 1px; }
@@ -516,6 +519,9 @@ td:has(.cal-cell) { white-space: nowrap; }
 @media (max-width: 640px) {
   .subscribe-btn { padding: 9px 10px; font-size: 13px; }
   .sub-actions .btn { padding: 6px 9px; }
+}
+@media (max-width: 640px) {
+  .cal-add { padding: 6px 9px; }
 }
 
 /* manual update button moved to the bottom, after official site links */
