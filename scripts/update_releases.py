@@ -202,11 +202,6 @@ BAD_LINK = re.compile(
     re.I,
 )
 
-# 先前刻意未收錄的商品（更新時不再自動加入）：ヴァンガード 2026-12-04 スペシャルシリーズ「ランダムマスターデッキ 26人の先導者」
-EXCLUDED_URLS = {
-    "https://cf-vanguard.com/products/trial/dz-ss22",
-}
-
 NOT_RELEASE_DATE = re.compile(r"受注開始|予約開始|予約受付|注文開始|受付開始|応募|抽選|締切|締め切り")
 
 ACCESSORY = re.compile(
@@ -834,8 +829,6 @@ def main():
                     skipped_accessory += 1
                     continue
                 u = norm_url(it.get("url", ""))
-                if u and u in EXCLUDED_URLS:
-                    continue
                 if u and u in known_urls:
                     continue
                 dup = False

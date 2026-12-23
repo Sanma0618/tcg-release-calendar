@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 10:51 (UTC+8)",
+  "updatedAt": "2026-12-23 11:12 (UTC+8)",
   "games": [
     {
       "id": "vg",
@@ -194,6 +194,14 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-04",
+      "game": "vg",
+      "gameName": "ヴァンガード",
+      "product": "スペシャルシリーズ「ランダムマスターデッキ 26人の先導者」",
+      "note": "日本語版",
+      "source": "https://cf-vanguard.com/products/trial/dz-ss22/"
+    },
     {
       "date": "2026-12-05",
       "game": "digimon",
