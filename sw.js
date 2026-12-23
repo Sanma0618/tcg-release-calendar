@@ -1,5 +1,5 @@
 /* TCG 發售月曆 service worker */
-const VERSION = "v11";
+const VERSION = "v12";
 const STATIC_CACHE = "tcg-static-" + VERSION;
 const DATA_CACHE = "tcg-data-" + VERSION;
 const PRECACHE = [

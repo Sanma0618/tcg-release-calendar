@@ -9,7 +9,8 @@ TCG 發售月曆 — 每週自動更新腳本（只用 Python 標準函式庫）
 2. 逐一讀取各遊戲官網的商品列表頁，解析「已公布確切日期」的卡牌商品，
    只把新發現的商品「加入」data/releases.json；既有已確認的資料不會被修改或刪除。
    任何網站連線失敗、改版或解析不到東西時，只記錄警告並保留原資料。
-3. 視窗結束日（scope.windowTo）過後，自動往後延伸 6 個月，讓新公布的商品能被收錄。
+3. 收錄範圍：只收錄 windowFrom（2026-12-01）當天與之後、有確切日期的卡牌商品，沒有結束日上限；
+   之後公布的商品不論多晚都會被收錄。
 
 用法：
   python3 scripts/update_releases.py            # 實際更新檔案
@@ -200,6 +201,11 @@ BAD_LINK = re.compile(
     r"\?tags=|\?cat|/cat/|/page/\d|#cardlist|\.(png|jpe?g|webp|gif)(\?|$)",
     re.I,
 )
+
+# 先前刻意未收錄的商品（更新時不再自動加入）：ヴァンガード 2026-12-04 スペシャルシリーズ「ランダムマスターデッキ 26人の先導者」
+EXCLUDED_URLS = {
+    "https://cf-vanguard.com/products/trial/dz-ss22",
+}
 
 NOT_RELEASE_DATE = re.compile(r"受注開始|予約開始|予約受付|注文開始|受付開始|応募|抽選|締切|締め切り")
 
@@ -771,12 +777,6 @@ def main():
 
     scope = sources.setdefault("scope", {})
     window_from = dt.date.fromisoformat(scope.get("windowFrom", "2026-12-01"))
-    window_to = dt.date.fromisoformat(scope.get("windowTo", "2027-06-30"))
-    if today > window_to:
-        new_to = add_months(today.replace(day=1), 7) - dt.timedelta(days=1)
-        print(f"視窗結束日 {window_to} 已過，延伸到 {new_to}")
-        window_to = new_to
-        scope["windowTo"] = new_to.isoformat()
 
     report = {"added": [], "warnings": [], "removed_games": removed}
     if not args.no_fetch:
@@ -824,7 +824,7 @@ def main():
             skipped_accessory = 0
             for it in found:
                 date = it["date"]
-                if not (window_from.isoformat() <= date <= window_to.isoformat()):
+                if date < window_from.isoformat():
                     continue
                 title = clean_title(gid, it["title"])
                 if not title or BAD_TITLE.match(title):
@@ -834,6 +834,8 @@ def main():
                     skipped_accessory += 1
                     continue
                 u = norm_url(it.get("url", ""))
+                if u and u in EXCLUDED_URLS:
+                    continue
                 if u and u in known_urls:
                     continue
                 dup = False

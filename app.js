@@ -49,7 +49,16 @@
   function monthList(releases) {
     var set = {};
     for (var m = RANGE_START; m <= RANGE_END; m = shiftMonth(m, 1)) set[m] = true;
-    releases.forEach(function (r) { if (/^\d{4}-\d{2}/.test(r.date)) set[r.date.slice(0, 7)] = true; });
+    // 從 2026-12 連續列到「2027-06」與資料中最晚月份兩者較晚的那一個，中間沒有資料的月份也會出現
+    var end = RANGE_END;
+    releases.forEach(function (r) {
+      if (/^\d{4}-\d{2}/.test(r.date)) {
+        var rm = r.date.slice(0, 7);
+        if (rm > end) end = rm;
+        if (rm < RANGE_START) set[rm] = true;
+      }
+    });
+    for (var n = RANGE_START; n <= end; n = shiftMonth(n, 1)) set[n] = true;
     return Object.keys(set).sort();
   }
   function formatDate(date) { return date.replace(/-/g, "/"); }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 10:16 (UTC+8)",
+  "updatedAt": "2026-12-23 10:51 (UTC+8)",
   "games": [
     {
       "id": "vg",
@@ -993,6 +993,30 @@
       "product": "スタートデッキ 我愛羅【ST-03】",
       "note": "日本語版",
       "source": "https://www.naruto-cardgame.com/jp/products/decks/st03.php"
+    },
+    {
+      "date": "2027-07-17",
+      "game": "gundam",
+      "gameName": "ガンダムカードゲーム",
+      "product": "[ST16]",
+      "note": "日本語版",
+      "source": "https://www.gundam-gcg.com/jp/products/st16.html"
+    },
+    {
+      "date": "2027-07-31",
+      "game": "gundam",
+      "gameName": "ガンダムカードゲーム",
+      "product": "Newtype Resonance [GD09]",
+      "note": "日本語版",
+      "source": "https://www.gundam-gcg.com/jp/products/gd09.html"
+    },
+    {
+      "date": "2027-10-01",
+      "game": "mtg",
+      "gameName": "魔法風雲會",
+      "product": "賽費爾",
+      "note": "官方上市日期",
+      "source": "https://magic.wizards.com/zh-hant/products/zhalfir"
     }
   ]
 }
